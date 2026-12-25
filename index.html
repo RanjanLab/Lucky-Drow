@@ -962,22 +962,15 @@
       }
 
       function buildHindiShareMessage() {
-        const rewardAmt = Number(getActiveDraw().rewardAmount || 100) || 100;
-        const rewardFormatted = rewardAmt.toLocaleString("en-IN");
         return [
-          "😊 दोस्तों,",
-          "मैंने Lucky Rewards ज्वाइन कर लिया है। अब बस Winning का इंतजार है! 🎉🏆",
+          "😊 दोस्तों, मैंने खुद Lucky Draw ज्वाइन किया है—अभी joining बिल्कुल फ्री है।",
           "",
-          `💰 ₹${rewardFormatted} का Reward जीतने का मौका है।`,
+          "₹100 से ₹10,000 तक का ",
+          "Lucky Draw है, एंट्री और रिजल्ट सीधे dashboard पर दिखते हैं और वहीं से चेक हो जाते हैं।",
           "",
-          "आप भी फ्री में ज्वाइन कर सकते हैं। इसमें कोई Joining Fee नहीं है। 🎁",
-          "",
-          "मैंने तो ज्वाइन कर लिया, अब आपकी बारी है! 😍",
-          "",
+          "क्या पता इस बार winning आपका हो जाए, आपका लक चमक जाए! 🍀🏆",
           "👇",
-          getShareUrl(),
-          "",
-          "चलो देखते हैं, किसकी किस्मत चमकती है! 🍀🏆"
+          getShareUrl()
         ].join("\n");
       }
 
