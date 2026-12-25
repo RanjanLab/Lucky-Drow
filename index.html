@@ -10,1476 +10,277 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <title>Lucky Draw & Rewards</title>
 
-  <link id="faviconLink" rel="icon" type="image/svg+xml" href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b3b2c%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23057a55%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22220%22%20width%3D%22240%22%20height%3D%22180%22%20rx%3D%2224%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%22168%22%20width%3D%22280%22%20height%3D%2268%22%20rx%3D%2218%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22234%22%20y%3D%22168%22%20width%3D%2244%22%20height%3D%22232%22%20fill%3D%22url(%23gold)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22226%22%20width%3D%22240%22%20height%3D%2212%22%20fill%3D%22rgba(0%2C0%2C0%2C0.08)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20196%20168%20172%20132C156%20108%20172%2082%20198%2088C226%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20316%20168%20340%20132C356%20108%20340%2082%20314%2088C286%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22168%22%20r%3D%2220%22%20fill%3D%22%23f59e0b%22%2F%3E%3Ctext%20x%3D%22256%22%20y%3D%22456%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fef08a%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%3ELUCKY%20REWARDS%3C%2Ftext%3E%3C%2Fsvg%3E" />
-  <link id="appleTouchIcon" rel="apple-touch-icon" href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b3b2c%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23057a55%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22220%22%20width%3D%22240%22%20height%3D%22180%22%20rx%3D%2224%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%22168%22%20width%3D%22280%22%20height%3D%2268%22%20rx%3D%2218%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22234%22%20y%3D%22168%22%20width%3D%2244%22%20height%3D%22232%22%20fill%3D%22url(%23gold)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22226%22%20width%3D%22240%22%20height%3D%2212%22%20fill%3D%22rgba(0%2C0%2C0%2C0.08)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20196%20168%20172%20132C156%20108%20172%2082%20198%2088C226%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20316%20168%20340%20132C356%20108%20340%2082%20314%2088C286%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22168%22%20r%3D%2220%22%20fill%3D%22%23f59e0b%22%2F%3E%3Ctext%20x%3D%22256%22%20y%3D%22456%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fef08a%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%3ELUCKY%20REWARDS%3C%2Ftext%3E%3C%2Fsvg%3E" />
+  <link id="faviconLink" rel="icon" type="image/svg+xml" href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b3b2c%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23057a55%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22220%22%20width%3D%22240%22%20height%3D%22180%22%20rx%3D%2224%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%22168%22%20width%3D%22280%22%20height%3D%2268%22%20rx%3D%2218%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22234%22%20y%3D%22168%22%20width%3D%2244%22%20height%3D%22232%22%20fill%3D%22url(%23gold)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22226%22%20width%3D%22240%20height%3D%2212%22%20fill%3D%22rgba(0%2C0%2C0%2C0.08)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20196%20168%20172%20132C156%20108%20172%2082%20198%2088C226%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20316%20168%20340%20132C356%20108%20340%2082%20314%2088C286%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22168%22%20r%3D%2220%22%20fill%3D%22%23f59e0b%22%2F%3E%3Ctext%20x%3D%22256%22%20y%3D%22456%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fef08a%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%3ELUCKY%20REWARDS%3C%2Ftext%3E%3C%2Fsvg%3E" />
+  <link id="appleTouchIcon" rel="apple-touch-icon" href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b3b2c%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23057a55%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22220%22%20width%3D%22240%22%20height%3D%22180%22%20rx%3D%2224%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22116%20y%3D%22168%22%20width%3D%22280%20height%3D%2268%22%20rx%3D%2218%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22234%20y%3D%22168%22%20width%3D%2244%22%20height%3D%22232%22%20fill%3D%22url(%23gold)%22%2F%3E%3Crect%20x%3D%22136%20y%3D%22226%22%20width%3D%22240%20height%3D%2212%22%20fill%3D%22rgba(0%2C0%2C0%2C0.08)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20196%20168%20172%20132C156%20108%20172%2082%20198%2088C226%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20316%20168%20340%20132C356%20108%20340%2082%20314%2088C286%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22168%22%20r%3D%2220%22%20fill%3D%22%23f59e0b%22%2F%3E%3Ctext%20x%3D%22256%22%20y%3D%22456%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fef08a%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%3ELUCKY%20REWARDS%3C%2Ftext%3E%3C%2Fsvg%3E" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="🎁 Lucky Draw & Cash Rewards" />
   <meta property="og:description" content="बिलकुल फ्री में जुड़ें और सीधे अपने UPI खाते में इनाम जीतें!" />
-  <meta property="og:image" content="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b3b2c%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23057a55%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22220%22%20width%3D%22240%22%20height%3D%22180%22%20rx%3D%2224%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%22168%22%20width%3D%22280%22%20height%3D%2268%22%20rx%3D%2218%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22234%22%20y%3D%22168%22%20width%3D%2244%22%20height%3D%22232%22%20fill%3D%22url(%23gold)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22226%22%20width%3D%22240%22%20height%3D%2212%22%20fill%3D%22rgba(0%2C0%2C0%2C0.08)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20196%20168%20172%20132C156%20108%20172%2082%20198%2088C226%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20316%20168%20340%20132C356%20108%20340%2082%20314%2088C286%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22168%22%20r%3D%2220%22%20fill%3D%22%23f59e0b%22%2F%3E%3Ctext%20x%3D%22256%22%20y%3D%22456%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fef08a%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%3ELUCKY%20REWARDS%3C%2Ftext%3E%3C%2Fsvg%3E" />
+  <meta property="og:image" content="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b3b2c%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23057a55%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22220%22%20width%3D%22240%22%20height%3D%22180%22%20rx%3D%2224%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22116%20y%3D%22168%22%20width%3D%22280%20height%3D%2268%22%20rx%3D%2218%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22234%22%20y%3D%22168%22%20width%3D%2244%22%20height%3D%22232%22%20fill%3D%22url(%23gold)%22%2F%3E%3Crect%20x%3D%22136%20y%3D%22226%22%20width%3D%22240%20height%3D%2212%22%20fill%3D%22rgba(0%2C0%2C0%2C0.08)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20196%20168%20172%20132C156%20108%20172%2082%20198%2088C226%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20316%20168%20340%20132C356%20108%20340%2082%20314%2088C286%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22168%22%20r%3D%2220%22%20fill%3D%22%23f59e0b%22%2F%3E%3Ctext%20x%3D%22256%22%20y%3D%22456%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fef08a%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%3ELUCKY%20REWARDS%3C%2Ftext%3E%3C%2Fsvg%3E" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="🎁 Lucky Draw & Cash Rewards" />
   <meta name="twitter:description" content="बिलकुल फ्री में जुड़ें और सीधे अपने UPI खाते में इनाम जीतें!" />
 
   <style>
     :root {
-      --bg: #f6f8fc;
-      --surface: #ffffff;
-      --surface-soft: #f8fafc;
-      --primary: #1a56db;
-      --primary-dark: #1e429f;
-      --success: #057a55;
-      --success-bg: #def7ec;
-      --whatsapp: #25d366;
-      --whatsapp-dark: #1da851;
-      --danger: #e02424;
-      --danger-bg: #fde8e8;
-      --text: #0f172a;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 10px 24px rgba(15, 23, 42, 0.07);
-      --radius: 16px;
+      --bg: #f6f8fc; --surface: #ffffff; --surface-soft: #f8fafc; --primary: #1a56db; --primary-dark: #1e429f;
+      --success: #057a55; --success-bg: #def7ec; --whatsapp: #25d366; --whatsapp-dark: #1da851;
+      --danger: #e02424; --danger-bg: #fde8e8; --text: #0f172a; --muted: #64748b; --border: #e2e8f0;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05); --shadow-md: 0 10px 24px rgba(15, 23, 42, 0.07); --radius: 16px;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-      user-select: none;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; user-select: none; }
     input, textarea, select { user-select: text; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg); color: var(--text); min-height: 100dvh; display: flex; flex-direction: column; }
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      min-height: 100dvh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .topbar-inner {
-      max-width: 1020px;
-      margin: 0 auto;
-      padding: 10px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-weight: 800;
-      font-size: 16.5px;
-      color: var(--text);
-      letter-spacing: -0.2px;
-    }
-
-    .brand-icon {
-      width: 30px;
-      height: 30px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, #1a56db, #057a55);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 15px;
-      box-shadow: 0 3px 10px rgba(26, 86, 219, 0.2);
-    }
-
+    .topbar { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+    .topbar-inner { max-width: 1020px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 16.5px; color: var(--text); letter-spacing: -0.2px; }
+    .brand-trigger { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 999px; border: 1px solid #dbeafe; background: #f8fafc; color: var(--text); font-size: 15px; font-weight: 800; cursor: pointer; }
+    .brand-icon { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #1a56db, #057a55); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 15px; }
+    .hamburger-bars { font-size: 14px; color: #334155; font-weight: 900; line-height: 1; }
     .topbar-meta { display: flex; align-items: center; gap: 8px; }
-
-    .live-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: #ecfdf5;
-      color: #057a55;
-      border: 1px solid #a7f3d0;
-      font-size: 11px;
-      font-weight: 700;
-    }
-
+    .live-pill { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; background: #ecfdf5; color: #057a55; border: 1px solid #a7f3d0; font-size: 11px; font-weight: 700; }
     .live-dot { width: 6px; height: 6px; border-radius: 50%; background: #10b981; }
 
-    @keyframes modernSpin {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
-    }
+    .drawer-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.52); backdrop-filter: blur(3px); z-index: 180; display: none; }
+    .drawer-backdrop.open { display: block; }
+    .drawer-panel { position: fixed; top: 0; left: 0; bottom: 0; width: 270px; max-width: 82vw; background: #ffffff; z-index: 190; transform: translateX(-100%); transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1); box-shadow: 12px 0 32px rgba(15, 23, 42, 0.2); display: flex; flex-direction: column; padding: 18px 14px; }
+    .drawer-panel.open { transform: translateX(0); }
+    .drawer-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; margin-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .drawer-title { font-size: 16px; font-weight: 900; color: var(--text); display: flex; align-items: center; gap: 8px; }
+    .drawer-nav { display: flex; flex-direction: column; gap: 6px; }
+    .drawer-nav-btn { width: 100%; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px; background: #f8fafc; color: var(--text); font-size: 13.5px; font-weight: 800; text-align: left; cursor: pointer; display: flex; align-items: center; gap: 10px; }
+    .drawer-nav-btn.primary-item { background: linear-gradient(135deg, #eff6ff 0%, #ecfdf5 100%); border-color: #bfdbfe; color: #0f172a; }
 
-    .btn-spinner {
-      display: inline-block;
-      width: 15px;
-      height: 15px;
-      border: 2.5px solid currentColor;
-      border-right-color: transparent;
-      border-radius: 50%;
-      animation: modernSpin 0.7s linear infinite;
-      vertical-align: middle;
-      margin-right: 6px;
-    }
+    .floating-result-btn { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 90; display: inline-flex; align-items: center; gap: 7px; padding: 12px 22px; border: none; border-radius: 999px; background: linear-gradient(135deg, #0f172a 0%, #1a56db 100%); color: #ffffff; font-size: 13.5px; font-weight: 800; cursor: pointer; box-shadow: 0 10px 24px rgba(26, 86, 219, 0.36); white-space: nowrap; }
+    .floating-result-btn.hidden-fab { display: none; }
 
-    button.is-busy,
-    a.is-busy {
-      opacity: 0.78;
-      pointer-events: none;
-    }
+    @keyframes modernSpin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    .btn-spinner { display: inline-block; width: 14px; height: 14px; border: 2.5px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: modernSpin 0.7s linear infinite; vertical-align: middle; margin-right: 6px; flex-shrink: 0; }
+    button.is-busy, a.is-busy { opacity: 0.78; pointer-events: none; }
 
-    .site-wrap {
-      flex: 1;
-      width: 100%;
-      max-width: 940px;
-      margin: 0 auto;
-      padding: 16px 14px 28px;
-    }
-
+    .site-wrap { flex: 1; width: 100%; max-width: 940px; margin: 0 auto; padding: 16px 14px 84px; }
     .page-view { display: none; }
     .page-view.active { display: block; }
 
-    .home-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      align-items: start;
-    }
-
-    @media (max-width: 780px) {
-      .home-grid { grid-template-columns: 1fr; gap: 12px; }
-    }
-
-    .left-col, .right-col {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      min-width: 0;
-    }
-
+    .home-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 780px) { .home-grid { grid-template-columns: 1fr; gap: 12px; } }
+    .left-col, .right-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
     .right-col.is-loading-hidden { display: none; }
 
     .prize-carousel-wrap { position: relative; }
-
-    .prizes-scroll {
-      display: flex;
-      gap: 12px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      scroll-behavior: smooth;
-      padding-bottom: 6px;
-      scrollbar-width: none;
-      -webkit-overflow-scrolling: touch;
-    }
-
+    .prizes-scroll { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding-bottom: 6px; scrollbar-width: none; }
     .prizes-scroll::-webkit-scrollbar { display: none; }
-
-    .card-arrow-btn {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: 5;
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      background: rgba(15, 23, 42, 0.55);
-      color: #ffffff;
-      font-size: 16px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      backdrop-filter: blur(4px);
-      transition: background 0.15s ease, transform 0.12s ease;
-    }
-
+    .card-arrow-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 5; width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.35); background: rgba(15, 23, 42, 0.55); color: #ffffff; font-size: 16px; font-weight: 800; display: flex; align-items: center; justify-content: center; cursor: pointer; }
     .card-arrow-btn.hidden-arrow { display: none; }
     .card-arrow-btn.prev { left: 10px; }
     .card-arrow-btn.next { right: 10px; }
 
-    .card-arrow-btn:active {
-      background: rgba(15, 23, 42, 0.85);
-      transform: translateY(-50%) scale(0.94);
-    }
+    .prize-skeleton-card { flex: 0 0 100%; border-radius: 18px; padding: 28px 20px; background: linear-gradient(135deg, #ffffff 0%, #eff6ff 55%, #ecfdf5 100%); border: 1.5px solid #bfdbfe; box-shadow: var(--shadow-md); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; min-height: 196px; }
+    .prize-skeleton-spinner { width: 40px; height: 40px; border-radius: 50%; border: 4px solid #dbeafe; border-top-color: #1a56db; border-right-color: #057a55; animation: modernSpin 0.8s linear infinite; }
 
-    .prize-skeleton-card {
-      flex: 0 0 100%;
-      border-radius: 18px;
-      padding: 28px 20px;
-      background: linear-gradient(135deg, #ffffff 0%, #eff6ff 55%, #ecfdf5 100%);
-      border: 1.5px solid #bfdbfe;
-      box-shadow: var(--shadow-md);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      text-align: center;
-      min-height: 196px;
-    }
-
-    .prize-skeleton-spinner {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      border: 4px solid #dbeafe;
-      border-top-color: #1a56db;
-      border-right-color: #057a55;
-      animation: modernSpin 0.8s linear infinite;
-    }
-
-    .reward-card {
-      position: relative;
-      overflow: hidden;
-      flex: 0 0 100%;
-      scroll-snap-align: center;
-      border-radius: 18px;
-      padding: 18px 46px;
-      background: linear-gradient(135deg, #0b3b2c 0%, #057a55 52%, #0e9f6e 100%);
-      color: #ffffff;
-      text-align: center;
-      box-shadow: 0 10px 24px rgba(5, 122, 85, 0.24);
-      border: 1px solid rgba(255, 255, 255, 0.24);
-    }
-
-    .reward-card.locked-prize {
-      background: linear-gradient(145deg, #1e293b 0%, #334155 60%, #475569 100%);
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      opacity: 0.92;
-    }
-
-    .reward-card::before {
-      content: "";
-      position: absolute;
-      top: -45%;
-      right: -25%;
-      width: 190px;
-      height: 190px;
-      background: radial-gradient(circle, rgba(255, 215, 0, 0.28) 0%, rgba(255, 215, 0, 0) 70%);
-      pointer-events: none;
-    }
-
-    .reward-card::after {
-      content: "";
-      position: absolute;
-      bottom: -40%;
-      left: -20%;
-      width: 165px;
-      height: 165px;
-      background: radial-gradient(circle, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 70%);
-      pointer-events: none;
-    }
-
+    .reward-card { position: relative; overflow: hidden; flex: 0 0 100%; scroll-snap-align: center; border-radius: 18px; padding: 18px 46px; background: linear-gradient(135deg, #0b3b2c 0%, #057a55 52%, #0e9f6e 100%); color: #ffffff; text-align: center; box-shadow: 0 10px 24px rgba(5, 122, 85, 0.24); border: 1px solid rgba(255, 255, 255, 0.24); }
+    .reward-card.locked-prize { background: linear-gradient(145deg, #1e293b 0%, #334155 60%, #475569 100%); opacity: 0.92; }
     .reward-card-inner { position: relative; z-index: 1; }
-
-    .reward-top-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      margin-bottom: 8px;
-    }
-
-    .reward-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(255, 255, 255, 0.16);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      padding: 3px 11px;
-      border-radius: 999px;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.7px;
-      text-transform: uppercase;
-      color: #fef3c7;
-      backdrop-filter: blur(4px);
-    }
-
-    .lock-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      background: rgba(15, 23, 42, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 10px;
-      font-weight: 800;
-      color: #e2e8f0;
-    }
-
-    .reward-icon-ring {
-      position: relative;
-      width: 44px;
-      height: 44px;
-      margin: 0 auto 8px;
-      border-radius: 50%;
-      background: linear-gradient(145deg, #fde047, #f59e0b);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 21px;
-      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.4), inset 0 2px 4px rgba(255, 255, 255, 0.65);
-      animation: giftPulse 1.8s ease-in-out infinite;
-    }
-
-    @keyframes giftPulse {
-      0%, 100% {
-        transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(253, 224, 71, 0.65), 0 4px 12px rgba(245, 158, 11, 0.4);
-      }
-      50% {
-        transform: scale(1.1);
-        box-shadow: 0 0 0 11px rgba(253, 224, 71, 0), 0 6px 18px rgba(245, 158, 11, 0.55);
-      }
-    }
-
-    .reward-card.locked-prize .reward-icon-ring {
-      background: rgba(255, 255, 255, 0.16);
-      box-shadow: none;
-      animation: none;
-    }
-
-    .reward-label {
-      font-size: 10.5px;
-      color: rgba(255, 255, 255, 0.86);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      margin-bottom: 2px;
-    }
-
-    .reward-amount {
-      font-size: 38px;
-      font-weight: 900;
-      color: #ffffff;
-      line-height: 1.08;
-      letter-spacing: -0.5px;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
-      margin-bottom: 4px;
-    }
-
-    .reward-sub {
-      font-size: 11.5px;
-      color: #d1fae5;
-      font-weight: 500;
-      margin-bottom: 13px;
-    }
-
-    .reward-card.locked-prize .reward-sub { color: #cbd5e1; }
-
-    .join-btn {
-      position: relative;
-      overflow: hidden;
-      width: 100%;
-      padding: 11px 14px;
-      border: none;
-      border-radius: 11px;
-      background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
-      color: #111928;
-      font-size: 15px;
-      font-weight: 800;
-      letter-spacing: 0.2px;
-      cursor: pointer;
-      box-shadow: 0 5px 14px rgba(245, 158, 11, 0.34);
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .join-btn:not(.locked-btn)::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: -120%;
-      width: 65%;
-      height: 100%;
-      background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.72) 50%, transparent 100%);
-      transform: skewX(-22deg);
-      animation: btnShine 2.2s ease-in-out infinite;
-      pointer-events: none;
-    }
-
-    @keyframes btnShine {
-      0% { left: -120%; }
-      55%, 100% { left: 160%; }
-    }
-
-    .join-btn:active { transform: scale(0.98); }
-
-    .join-btn.locked-btn {
-      background: rgba(255, 255, 255, 0.16);
-      color: #e2e8f0;
-      box-shadow: none;
-      cursor: not-allowed;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-    }
+    .reward-top-row { display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 8px; }
+    .reward-badge { display: inline-flex; align-items: center; gap: 5px; background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.28); padding: 3px 11px; border-radius: 999px; font-size: 10px; font-weight: 700; text-transform: uppercase; color: #fef3c7; }
+    .lock-pill { display: inline-flex; align-items: center; gap: 4px; background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(255, 255, 255, 0.22); padding: 3px 9px; border-radius: 999px; font-size: 10px; font-weight: 800; color: #e2e8f0; }
+    .reward-icon-ring { width: 44px; height: 44px; margin: 0 auto 8px; border-radius: 50%; background: linear-gradient(145deg, #fde047, #f59e0b); display: flex; align-items: center; justify-content: center; font-size: 21px; }
+    .reward-label { font-size: 10.5px; color: rgba(255, 255, 255, 0.86); font-weight: 700; text-transform: uppercase; margin-bottom: 2px; }
+    .reward-amount { font-size: 38px; font-weight: 900; color: #ffffff; line-height: 1.08; margin-bottom: 4px; }
+    .reward-sub { font-size: 11.5px; color: #d1fae5; margin-bottom: 13px; }
+    .join-btn { width: 100%; padding: 11px 14px; border: none; border-radius: 11px; background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%); color: #111928; font-size: 15px; font-weight: 800; cursor: pointer; }
+    .join-btn.locked-btn { background: rgba(255, 255, 255, 0.16); color: #e2e8f0; cursor: not-allowed; }
 
     .inline-section { display: none; }
     .inline-section.open { display: block; animation: fadeDown 0.2s ease-out; }
+    @keyframes fadeDown { from { transform: translateY(-6px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
 
-    @keyframes fadeDown {
-      from { transform: translateY(-6px); opacity: 0; }
-      to { transform: translateY(0); opacity: 1; }
-    }
-
-    .card {
-      background: var(--surface);
-      border-radius: 16px;
-      padding: 14px;
-      box-shadow: var(--shadow-md);
-      border: 1px solid var(--border);
-    }
-
-    .join-color-card {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(160deg, #ffffff 0%, #eff6ff 55%, #ecfdf5 100%);
-      border-radius: 18px;
-      padding: 16px;
-      box-shadow: 0 12px 26px rgba(26, 86, 219, 0.14);
-      border: 1.5px solid #bfdbfe;
-    }
-
-    .join-color-card::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, #1a56db, #7e3af2, #057a55);
-    }
-
-    .join-color-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
-      padding-bottom: 9px;
-      border-bottom: 1px solid #dbeafe;
-    }
-
-    .join-color-title {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 15.5px;
-      font-weight: 800;
-      color: #0f172a;
-    }
-
-    .join-head-badge {
-      background: linear-gradient(135deg, #1a56db, #7e3af2);
-      color: #ffffff;
-      font-size: 10px;
-      font-weight: 800;
-      padding: 3px 9px;
-      border-radius: 999px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
+    .card { background: var(--surface); border-radius: 16px; padding: 14px; box-shadow: var(--shadow-md); border: 1px solid var(--border); }
+    .join-color-card { position: relative; overflow: hidden; background: linear-gradient(160deg, #ffffff 0%, #eff6ff 55%, #ecfdf5 100%); border-radius: 18px; padding: 16px; box-shadow: 0 12px 26px rgba(26, 86, 219, 0.14); border: 1.5px solid #bfdbfe; }
+    .join-color-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #1a56db, #7e3af2, #057a55); }
+    .join-color-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 9px; border-bottom: 1px solid #dbeafe; }
+    .join-color-title { display: inline-flex; align-items: center; gap: 7px; font-size: 15.5px; font-weight: 800; color: #0f172a; }
+    .join-head-badge { background: linear-gradient(135deg, #1a56db, #7e3af2); color: #ffffff; font-size: 10px; font-weight: 800; padding: 3px 9px; border-radius: 999px; text-transform: uppercase; }
     .field-box { margin-bottom: 10px; }
-
-    .field-label {
-      display: block;
-      font-size: 11px;
-      font-weight: 700;
-      color: #334155;
-      margin-bottom: 4px;
-    }
-
-    .opt-tag {
-      font-size: 10px;
-      color: var(--muted);
-      font-weight: 600;
-      margin-left: 4px;
-    }
-
+    .field-label { display: block; font-size: 11px; font-weight: 700; color: #334155; margin-bottom: 4px; }
+    .opt-tag { font-size: 10px; color: var(--muted); font-weight: 600; margin-left: 4px; }
+    .autofill-tag { font-size: 10px; color: #057a55; font-weight: 800; margin-left: 6px; }
     .icon-input-wrap { position: relative; display: flex; align-items: center; }
-
-    .input-badge-icon {
-      position: absolute;
-      left: 6px;
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      pointer-events: none;
-    }
-
+    .input-badge-icon { position: absolute; left: 6px; width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; pointer-events: none; }
     .icon-badge-name { background: #dbeafe; color: #1d4ed8; }
     .icon-badge-phone { background: #d1fae5; color: #047857; }
     .icon-badge-upi { background: #ede9fe; color: #6d28d9; }
+    .color-input { width: 100%; padding: 10px 12px 10px 42px; border: 1.5px solid #cbd5e1; border-radius: 11px; font-size: 13.5px; font-weight: 600; outline: none; background: #ffffff; color: var(--text); }
+    .color-input.invalid-upi { border-color: var(--danger); }
+    .join-color-submit { flex: 1.4; padding: 11px 14px; border: none; border-radius: 11px; background: linear-gradient(135deg, #1a56db 0%, #057a55 100%); color: #ffffff; font-size: 14px; font-weight: 800; cursor: pointer; }
+    .close-btn { width: 26px; height: 26px; border-radius: 50%; border: none; background: #f1f5f9; font-size: 16px; line-height: 1; cursor: pointer; color: var(--text); }
 
-    .color-input {
-      width: 100%;
-      padding: 10px 12px 10px 42px;
-      border: 1.5px solid #cbd5e1;
-      border-radius: 11px;
-      font-size: 13.5px;
-      font-weight: 600;
-      outline: none;
-      background: #ffffff;
-      color: var(--text);
-      transition: border-color 0.16s ease, box-shadow 0.16s ease;
-    }
-
-    .color-input:focus {
-      border-color: #1a56db;
-      box-shadow: 0 0 0 3px rgba(26, 86, 219, 0.14);
-    }
-
-    .color-input.invalid-upi {
-      border-color: var(--danger);
-      box-shadow: 0 0 0 3px rgba(224, 36, 36, 0.12);
-    }
-
-    .join-color-submit {
-      flex: 1.4;
-      padding: 11px 14px;
-      border: none;
-      border-radius: 11px;
-      background: linear-gradient(135deg, #1a56db 0%, #057a55 100%);
-      color: #ffffff;
-      font-size: 14px;
-      font-weight: 800;
-      cursor: pointer;
-      box-shadow: 0 6px 16px rgba(5, 122, 85, 0.28);
-    }
-
-    .join-color-submit:active { transform: scale(0.98); }
-
-    .close-btn {
-      width: 26px; height: 26px;
-      border-radius: 50%;
-      border: none;
-      background: #f1f5f9;
-      font-size: 16px;
-      line-height: 1;
-      cursor: pointer;
-      color: var(--text);
-    }
-
-    .unlock-card {
-      position: relative;
-      overflow: hidden;
-      border-radius: 18px;
-      padding: 18px 16px;
-      background: linear-gradient(155deg, #0f172a 0%, #1e3a8a 55%, #065f46 100%);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.24);
-    }
-
-    .unlock-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-
-    .unlock-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(253, 224, 71, 0.18);
-      border: 1px solid rgba(253, 224, 71, 0.55);
-      color: #fef08a;
-      font-size: 10.5px;
-      font-weight: 800;
-      letter-spacing: 0.6px;
-      text-transform: uppercase;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-
-    .unlock-counter {
-      background: #ffffff;
-      color: #0f172a;
-      font-size: 13px;
-      font-weight: 900;
-      padding: 4px 11px;
-      border-radius: 999px;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
-    }
-
-    .unlock-heading {
-      font-size: 19.5px;
-      font-weight: 900;
-      color: #ffffff;
-      letter-spacing: -0.2px;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-
-    .unlock-desc {
-      font-size: 12.5px;
-      color: #e2e8f0;
-      margin-bottom: 13px;
-      line-height: 1.4;
-      font-weight: 500;
-    }
-
-    .unlock-desc strong { color: #fde047; font-weight: 800; }
-
-    .unlock-progress-panel {
-      background: rgba(15, 23, 42, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 12px;
-      padding: 10px 12px;
-      margin-bottom: 13px;
-    }
-
-    .unlock-progress-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 6px;
-    }
-
-    .unlock-progress-text { font-size: 13px; font-weight: 800; color: #ffffff; }
+    .unlock-card { border-radius: 18px; padding: 18px 16px; background: linear-gradient(155deg, #0f172a 0%, #1e3a8a 55%, #065f46 100%); color: #ffffff; }
+    .unlock-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+    .unlock-tag { background: rgba(253, 224, 71, 0.18); border: 1px solid rgba(253, 224, 71, 0.55); color: #fef08a; font-size: 10.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+    .unlock-counter { background: #ffffff; color: #0f172a; font-size: 13px; font-weight: 900; padding: 4px 11px; border-radius: 999px; }
+    .unlock-heading { font-size: 19.5px; font-weight: 900; margin-bottom: 4px; }
+    .unlock-desc { font-size: 12.5px; color: #e2e8f0; margin-bottom: 13px; }
+    .unlock-progress-panel { background: rgba(15, 23, 42, 0.55); border-radius: 12px; padding: 10px 12px; margin-bottom: 13px; }
+    .unlock-progress-meta { display: flex; justify-content: space-between; margin-bottom: 6px; }
+    .unlock-progress-text { font-size: 13px; font-weight: 800; }
     .unlock-progress-pct { font-size: 16px; font-weight: 900; color: #4ade80; }
+    .progress-track { width: 100%; height: 12px; background: rgba(255, 255, 255, 0.18); border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #fde047 0%, #22c55e 100%); border-radius: 999px; transition: width 0.35s ease; }
+    .btn-whatsapp { width: 100%; padding: 12px 14px; border: none; border-radius: 11px; background: linear-gradient(180deg, #25d366 0%, #16a34a 100%); color: #ffffff; font-size: 15px; font-weight: 800; cursor: pointer; }
 
-    .progress-track {
-      width: 100%; height: 12px;
-      background: rgba(255, 255, 255, 0.18);
-      border-radius: 999px;
-      overflow: hidden;
-    }
-
-    .progress-fill {
-      height: 100%; width: 0%;
-      background: linear-gradient(90deg, #fde047 0%, #22c55e 100%);
-      border-radius: 999px;
-      transition: width 0.35s ease;
-      box-shadow: 0 0 10px rgba(74, 222, 128, 0.6);
-    }
-
-    .btn-whatsapp {
-      width: 100%;
-      padding: 12px 14px;
-      border: none;
-      border-radius: 11px;
-      background: linear-gradient(180deg, #25d366 0%, #16a34a 100%);
-      color: #ffffff;
-      font-size: 15px;
-      font-weight: 800;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      box-shadow: 0 6px 16px rgba(22, 163, 74, 0.4);
-    }
-
-    .btn-whatsapp:active { background: var(--whatsapp-dark); transform: scale(0.98); }
-
-    .loading-box {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 22px 12px;
-      text-align: center;
-    }
-
-    .modern-loader {
-      width: 46px; height: 46px;
-      border-radius: 50%;
-      border: 4px solid #e5e7eb;
-      border-top-color: var(--primary);
-      border-right-color: var(--success);
-      animation: modernSpin 0.8s cubic-bezier(0.55, 0.15, 0.45, 0.85) infinite;
-      margin-bottom: 12px;
-    }
-
-    .loading-title { font-size: 14.5px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+    .loading-box { display: flex; flex-direction: column; align-items: center; padding: 22px 12px; text-align: center; }
+    .modern-loader { width: 46px; height: 46px; border-radius: 50%; border: 4px solid #e5e7eb; border-top-color: var(--primary); border-right-color: var(--success); animation: modernSpin 0.8s linear infinite; margin-bottom: 12px; }
+    .loading-title { font-size: 14.5px; font-weight: 700; margin-bottom: 3px; }
     .loading-sub { font-size: 12px; color: var(--muted); }
 
-    .success-pro-card {
-      position: relative;
-      overflow: hidden;
-      border-radius: 18px;
-      padding: 22px 18px;
-      background: #ffffff;
-      color: var(--text);
-      text-align: center;
-      border: 1px solid #d1fae5;
-      box-shadow: 0 12px 28px rgba(5, 122, 85, 0.12);
-      animation: successCardPop 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    }
+    .success-pro-card { border-radius: 18px; padding: 24px 18px; background: #ffffff; text-align: center; border: 1px solid #d1fae5; box-shadow: 0 12px 28px rgba(5, 122, 85, 0.12); }
+    .success-pro-inner { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .success-ring { width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 50%; background: #def7ec; display: flex; align-items: center; justify-content: center; }
+    .success-check { width: 46px; height: 46px; border-radius: 50%; background: #057a55; color: #ffffff; font-size: 23px; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+    .success-title { font-size: 19px; font-weight: 900; color: #0f172a; margin-bottom: 8px; }
+    .success-note-hindi { font-size: 13px; color: #334155; line-height: 1.6; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 11px 13px; width: 100%; }
 
-    .success-pro-card.winner-mode {
-      background: linear-gradient(180deg, #fffbeb 0%, #ffffff 48%);
-      border: 1.5px solid #fcd34d;
-      box-shadow: 0 16px 36px rgba(217, 119, 6, 0.18), 0 2px 6px rgba(15, 23, 42, 0.04);
-      padding: 26px 20px 22px;
-      text-align: center;
-    }
+    .result-hero-card { max-width: 520px; margin: 6px auto 14px; background: linear-gradient(160deg, #ffffff 0%, #eff6ff 55%, #ecfdf5 100%); border-radius: 20px; padding: 20px 18px; border: 1.5px solid #bfdbfe; box-shadow: var(--shadow-md); }
+    .result-hero-title { font-size: 20px; font-weight: 900; margin-bottom: 4px; }
+    .result-hero-sub { font-size: 12.5px; color: var(--muted); margin-bottom: 14px; font-weight: 600; }
+    .result-search-form { display: flex; gap: 8px; align-items: center; min-width: 0; width: 100%; }
+    .result-search-input { flex: 1 1 auto; min-width: 0; width: 100%; padding: 12px 14px; border: 1.5px solid #cbd5e1; border-radius: 12px; font-size: 14.5px; font-weight: 700; background: #ffffff; color: var(--text); outline: none; }
+    .result-check-btn { flex: 0 0 auto; flex-shrink: 0; white-space: nowrap; padding: 12px 18px; border-radius: 12px; border: none; background: var(--primary); color: #fff; font-size: 13.5px; font-weight: 800; cursor: pointer; }
+    .result-status-wrap { max-width: 520px; margin: 0 auto; }
+    .result-outcome-card { border-radius: 20px; padding: 24px 20px; text-align: center; background: #ffffff; border: 1.5px solid var(--border); box-shadow: var(--shadow-md); }
+    .result-outcome-card.win { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; background: linear-gradient(180deg, #fffbeb 0%, #ffffff 55%); border-color: #fcd34d; padding: 28px 22px; }
+    .result-outcome-card.win::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #f59e0b, #fbbf24, #057a55); }
+    .result-outcome-card.encourage { background: linear-gradient(180deg, #eff6ff 0%, #ffffff 55%); border-color: #93c5fd; }
+    .result-outcome-card.pending { background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 55%); border-color: #6ee7b7; }
+    .result-outcome-icon { width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; background: #f1f5f9; }
+    .result-outcome-card.win .result-outcome-icon { width: 72px; height: 72px; background: linear-gradient(145deg, #fef3c7, #fde68a); box-shadow: 0 0 0 6px rgba(251, 191, 36, 0.2); }
+    .result-outcome-title { font-size: 20px; font-weight: 900; margin-bottom: 6px; }
+    .win-amount-badge { display: inline-block; background: linear-gradient(135deg, #057a55 0%, #047857 100%); color: #ffffff; font-size: 28px; font-weight: 900; padding: 8px 26px; border-radius: 999px; margin-bottom: 12px; }
+    .result-outcome-desc { font-size: 13px; color: #334155; line-height: 1.55; font-weight: 600; margin-bottom: 14px; }
+    .result-entry-box { background: #ffffff; border: 1px solid #a7f3d0; border-radius: 14px; padding: 12px 14px; margin-bottom: 14px; text-align: left; font-size: 12.5px; line-height: 1.6; width: 100%; }
+    .result-outcome-card.win .result-entry-box { border-color: #fde68a; background: #fffdf7; text-align: center; }
+    .result-cta-btn { width: 100%; padding: 12px 16px; border: none; border-radius: 12px; background: linear-gradient(135deg, #057a55 0%, #1a56db 100%); color: #ffffff; font-size: 14.5px; font-weight: 800; cursor: pointer; }
+    .result-history-btn { margin-top: 10px; width: 100%; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 12px; background: #f8fafc; color: #0f172a; font-size: 13px; font-weight: 800; cursor: pointer; }
+    .history-list-wrap { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; text-align: left; width: 100%; }
+    .history-item-card { padding: 12px 14px; border-radius: 14px; border: 1px solid #e2e8f0; background: #ffffff; font-size: 12.5px; line-height: 1.5; }
+    .history-item-card.win { border-color: #fcd34d; background: #fffbeb; }
+    .history-item-card.loss { border-color: #cbd5e1; background: #f8fafc; }
 
-    .success-pro-card.winner-mode::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 5px;
-      background: linear-gradient(90deg, #f59e0b, #fbbf24, #057a55);
-    }
-
-    .success-pro-card.winner-mode .success-pro-inner {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-
-    .success-pro-card.lost-mode {
-      border-color: #e2e8f0;
-      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
-    }
-
-    @keyframes successCardPop {
-      0% { opacity: 0; transform: scale(0.96) translateY(8px); }
-      100% { opacity: 1; transform: scale(1) translateY(0); }
-    }
-
-    .success-pro-inner { position: relative; z-index: 1; text-align: center; }
-
-    .success-ring {
-      position: relative;
-      width: 60px; height: 60px;
-      margin: 0 auto 12px;
-      border-radius: 50%;
-      background: #def7ec;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .success-pro-card.winner-mode .success-ring {
-      width: 68px; height: 68px;
-      background: linear-gradient(145deg, #fef3c7, #fde68a);
-      box-shadow: 0 0 0 6px rgba(251, 191, 36, 0.18);
-      margin-bottom: 14px;
-    }
-
-    .success-pro-card.lost-mode .success-ring { background: #f1f5f9; }
-
-    .success-check {
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      background: #057a55;
-      color: #ffffff;
-      font-size: 22px;
-      font-weight: 900;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 6px 14px rgba(5, 122, 85, 0.25);
-    }
-
-    .success-pro-card.winner-mode .success-check {
-      width: 50px; height: 50px;
-      background: linear-gradient(145deg, #f59e0b, #d97706);
-      color: #ffffff;
-      font-size: 25px;
-      box-shadow: 0 8px 18px rgba(217, 119, 6, 0.34);
-    }
-
-    .success-pro-card.lost-mode .success-check {
-      background: #475569;
-      color: #ffffff;
-      box-shadow: none;
-    }
-
-    .success-title {
-      font-size: 18.5px;
-      font-weight: 900;
-      color: #0f172a;
-      margin-bottom: 6px;
-      letter-spacing: -0.2px;
-      text-align: center;
-      width: 100%;
-    }
-
-    .success-pro-card.winner-mode .success-title {
-      font-size: 20px;
-      color: #0f172a;
-      margin-bottom: 10px;
-    }
-
-    .win-amount-badge {
-      display: inline-block;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      color: #057a55;
-      font-size: 24px;
-      font-weight: 900;
-      padding: 6px 18px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-      text-align: center;
-    }
-
-    .success-pro-card.winner-mode .win-amount-badge {
-      background: linear-gradient(135deg, #057a55 0%, #047857 100%);
-      border: none;
-      color: #ffffff;
-      font-size: 28px;
-      padding: 8px 26px;
-      margin-bottom: 12px;
-      box-shadow: 0 8px 20px rgba(5, 122, 85, 0.25);
-      letter-spacing: -0.3px;
-    }
-
-    .success-sub {
-      font-size: 12.5px;
-      color: var(--muted);
-      font-weight: 600;
-      margin-bottom: 10px;
-      text-align: center;
-      width: 100%;
-    }
-
-    .winner-announce-box {
-      background: #fef3c7;
-      border: 1px solid #fde68a;
-      border-radius: 12px;
-      padding: 10px 12px;
-      margin-bottom: 10px;
-      font-size: 12.5px;
-      line-height: 1.5;
-      color: #92400e;
-      font-weight: 700;
-      text-align: center;
-      width: 100%;
-    }
-
-    .status-chip {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      color: #057a55;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-      text-align: center;
-    }
-
-    .success-pro-card.winner-mode .status-chip {
-      background: #fef3c7;
-      border: 1px solid #fcd34d;
-      color: #92400e;
-      font-weight: 800;
-      padding: 5px 14px;
-      font-size: 11.5px;
-    }
-
-    .upi-pill {
-      display: inline-block;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      padding: 6px 15px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 800;
-      color: var(--text);
-      text-align: center;
-    }
-
-    .success-pro-card.winner-mode .upi-pill {
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
-      padding: 7px 18px;
-      color: #0f172a;
-    }
-
-    .rejoin-btn {
-      margin-top: 13px;
-      width: 100%;
-      padding: 11px 14px;
-      border: none;
-      border-radius: 11px;
-      background: #057a55;
-      color: #ffffff;
-      font-size: 14px;
-      font-weight: 800;
-      cursor: pointer;
-      box-shadow: 0 5px 14px rgba(5, 122, 85, 0.22);
-      transition: transform 0.14s ease;
-      text-align: center;
-    }
-
-    .success-pro-card.winner-mode .rejoin-btn {
-      margin-top: 16px;
-      padding: 12px 16px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #057a55 0%, #10b981 100%);
-      box-shadow: 0 8px 18px rgba(5, 122, 85, 0.28);
-    }
-
-    .rejoin-btn:active { transform: scale(0.98); }
-
-    .social-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      padding-bottom: 10px;
-      margin-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .social-pill {
-      flex: 1;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      padding: 8px 6px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: #f8fafc;
-      color: var(--text);
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .social-pill:active { transform: scale(0.97); }
+    .social-bar { display: flex; gap: 6px; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .social-pill { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 8px 6px; border-radius: 10px; border: 1px solid var(--border); background: #f8fafc; font-size: 12.5px; font-weight: 700; cursor: pointer; }
     .social-pill.liked { background: #fef2f2; border-color: #fecaca; color: #dc2626; }
-
-    .comment-form {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      padding-bottom: 10px;
-      margin-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .comment-input {
-      flex: 1;
-      padding: 9px 12px;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      font-size: 13px;
-      outline: none;
-      background: #f8fafc;
-      color: var(--text);
-    }
-
-    .comment-input:focus { border-color: var(--primary); background: #fff; }
-
-    .comment-send-btn {
-      padding: 9px 14px;
-      border: none;
-      border-radius: 999px;
-      background: var(--primary);
-      color: #fff;
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
+    .comment-form { display: flex; align-items: center; gap: 7px; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .comment-input { flex: 1; padding: 9px 12px; border: 1px solid var(--border); border-radius: 999px; font-size: 13px; outline: none; background: #f8fafc; }
+    .comment-send-btn { padding: 9px 14px; border: none; border-radius: 999px; background: var(--primary); color: #fff; font-size: 12.5px; font-weight: 700; cursor: pointer; }
     .comment-send-btn.hidden-btn { display: none; }
-
-    .comment-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      max-height: 360px;
-      overflow-y: auto;
-    }
-
-    .comment-item {
-      display: flex;
-      gap: 9px;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      padding: 9px 10px;
-      border-radius: 11px;
-    }
-
-    .comment-avatar {
-      width: 32px; height: 32px; min-width: 32px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #1a56db, #3b82f6);
-      color: #ffffff;
-      font-weight: 800;
-      font-size: 13px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .comment-avatar.user-dp { background: linear-gradient(135deg, #057a55, #10b981); }
+    .comment-list { display: flex; flex-direction: column; gap: 8px; max-height: 360px; overflow-y: auto; }
+    .comment-item { display: flex; gap: 9px; background: #f8fafc; border: 1px solid var(--border); padding: 9px 10px; border-radius: 11px; }
+    .comment-avatar { width: 32px; height: 32px; min-width: 32px; border-radius: 50%; background: linear-gradient(135deg, #1a56db, #3b82f6); color: #fff; font-weight: 800; font-size: 13px; display: flex; align-items: center; justify-content: center; }
     .comment-body { flex: 1; }
+    .comment-name { font-size: 12px; font-weight: 700; display: flex; justify-content: space-between; margin-bottom: 1px; }
+    .comment-time { font-size: 10px; color: var(--muted); }
+    .comment-text { font-size: 12px; color: #334155; }
 
-    .comment-name {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text);
-      display: flex;
-      justify-content: space-between;
-      margin-bottom: 1px;
-    }
-
-    .comment-time { font-size: 10px; color: var(--muted); font-weight: 500; }
-    .comment-text { font-size: 12px; color: #334155; line-height: 1.35; }
-
-    .bottom-admin-wrap { margin-top: 22px; display: flex; justify-content: center; }
-
-    .bottom-admin-btn {
-      background: transparent;
-      border: none;
-      color: rgba(100, 116, 139, 0.32);
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.4px;
-      padding: 6px 12px;
-      cursor: pointer;
-      transition: color 0.15s ease;
-    }
-
-    .bottom-admin-btn:hover,
-    .bottom-admin-btn:active { color: var(--muted); }
-
-    .auth-card {
-      max-width: 440px;
-      margin: 18px auto;
-      background: var(--surface);
-      border-radius: 18px;
-      padding: 20px 18px;
-      box-shadow: var(--shadow-md);
-      border: 1px solid #dbeafe;
-    }
-
-    .auth-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: #eff6ff;
-      color: var(--primary);
-      border: 1px solid #bfdbfe;
-      font-size: 10.5px;
-      font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 999px;
-      margin-bottom: 8px;
-    }
-
-    .auth-title { font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 3px; }
+    .auth-card { max-width: 440px; margin: 18px auto; background: var(--surface); border-radius: 18px; padding: 20px 18px; box-shadow: var(--shadow-md); border: 1px solid #dbeafe; }
+    .auth-badge { display: inline-flex; background: #eff6ff; color: var(--primary); border: 1px solid #bfdbfe; font-size: 10.5px; font-weight: 800; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+    .auth-title { font-size: 19px; font-weight: 800; margin-bottom: 3px; }
     .auth-sub { font-size: 12.5px; color: var(--muted); margin-bottom: 14px; }
-
-    .admin-hero {
-      border-radius: 18px;
-      padding: 16px;
-      background: linear-gradient(135deg, #eff6ff 0%, #ecfdf5 100%);
-      border: 1px solid #bfdbfe;
-      margin-bottom: 14px;
-    }
-
-    .admin-hero-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 12px;
-    }
-
-    .admin-hero-title { font-size: 18px; font-weight: 800; color: #0f172a; }
-
-    .back-home-btn {
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      color: #0f172a;
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
+    .admin-hero { border-radius: 18px; padding: 16px; background: linear-gradient(135deg, #eff6ff 0%, #ecfdf5 100%); border: 1px solid #bfdbfe; margin-bottom: 14px; }
+    .admin-hero-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .admin-hero-title { font-size: 18px; font-weight: 800; }
+    .back-home-btn { border: 1px solid #cbd5e1; background: #fff; color: #0f172a; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer; }
     .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-
-    @media (max-width: 560px) {
-      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    .kpi-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      padding: 12px;
-    }
-
-    .kpi-label {
-      font-size: 10.5px;
-      font-weight: 700;
-      color: var(--muted);
-      text-transform: uppercase;
-      margin-bottom: 3px;
-    }
-
-    .kpi-value { font-size: 20px; font-weight: 900; color: #0f172a; }
+    .kpi-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; }
+    .kpi-label { font-size: 10.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-bottom: 3px; }
+    .kpi-value { font-size: 20px; font-weight: 900; }
     .kpi-value.green { color: var(--success); }
 
     .form-group { margin-bottom: 10px; }
-
-    .form-group label {
-      display: block;
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-
-    .form-control {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      font-size: 13.5px;
-      outline: none;
-      background: #fff;
-      color: var(--text);
-    }
-
-    .form-control:focus { border-color: var(--primary); }
-
-    .prize-slot-card {
-      background: #f8fafc;
-      border: 1.5px solid var(--border);
-      border-radius: 14px;
-      padding: 12px;
-      margin-bottom: 10px;
-      transition: border-color 0.15s ease, background 0.15s ease;
-    }
-
+    .form-group label { display: block; font-size: 11.5px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+    .form-control { width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; font-size: 13.5px; outline: none; background: #fff; }
+    .prize-slot-card { background: #f8fafc; border: 1.5px solid var(--border); border-radius: 14px; padding: 12px; margin-bottom: 10px; }
     .prize-slot-card.is-active-prize { background: #ecfdf5; border-color: #057a55; }
-
-    .prize-slot-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
-
-    .prize-slot-label { font-size: 12.5px; font-weight: 800; color: #0f172a; }
-
-    .prize-active-btn {
-      padding: 5px 11px;
-      border-radius: 999px;
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      color: #334155;
-      font-size: 11px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .prize-active-btn.active { background: #057a55; border-color: #057a55; color: #ffffff; }
-
+    .prize-slot-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .prize-slot-label { font-size: 12.5px; font-weight: 800; }
+    .prize-active-btn { padding: 5px 11px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; font-size: 11px; font-weight: 800; cursor: pointer; }
+    .prize-active-btn.active { background: #057a55; border-color: #057a55; color: #fff; }
     .prize-mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-
     .btn-row { display: flex; gap: 8px; margin-top: 10px; }
-
-    .btn {
-      flex: 1;
-      padding: 10px 12px;
-      border-radius: 10px;
-      border: none;
-      font-size: 13.5px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
+    .btn { flex: 1; padding: 10px 12px; border-radius: 10px; border: none; font-size: 13.5px; font-weight: 700; cursor: pointer; }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-success { background: var(--success); color: #fff; }
     .btn-danger { background: var(--danger-bg); color: var(--danger); }
     .btn-light { background: #f1f5f9; color: var(--text); }
-
-    .tabs {
-      display: flex;
-      gap: 6px;
-      background: #f1f5f9;
-      padding: 4px;
-      border-radius: 11px;
-      margin-bottom: 12px;
-    }
-
-    .tab-btn {
-      flex: 1;
-      padding: 8px 6px;
-      border: none;
-      background: transparent;
-      border-radius: 8px;
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--muted);
-      cursor: pointer;
-    }
-
-    .tab-btn.active { background: #ffffff; color: var(--primary); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08); }
-
+    .tabs { display: flex; gap: 5px; background: #f1f5f9; padding: 4px; border-radius: 11px; margin-bottom: 12px; flex-wrap: wrap; }
+    .tab-btn { flex: 1; min-width: 72px; padding: 8px 6px; border: none; background: transparent; border-radius: 8px; font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; }
+    .tab-btn.active { background: #fff; color: var(--primary); }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
+    .toggle-row { display: flex; align-items: center; justify-content: space-between; background: #fff; border: 1px solid var(--border); padding: 8px 10px; border-radius: 10px; margin-bottom: 8px; font-size: 12px; font-weight: 600; }
 
-    .toggle-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: #ffffff;
-      border: 1px solid var(--border);
-      padding: 8px 10px;
-      border-radius: 10px;
-      margin-bottom: 8px;
-      font-size: 12px;
-      font-weight: 600;
-    }
+    .admin-record-card { display: flex; flex-direction: column; gap: 8px; padding: 13px 14px; border: 1px solid var(--border); border-radius: 14px; margin-bottom: 10px; background: #f8fafc; cursor: pointer; }
+    .admin-record-card.archive-card, .admin-record-card.winner-history-card { cursor: default; background: #fff; }
+    .admin-record-card.winner-history-card { background: #fffbeb; border-color: #fcd34d; }
+    .admin-record-card.winner-row { background: #fef3c7; border-color: #f59e0b; }
+    .record-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .record-name { font-size: 14px; font-weight: 800; }
+    .record-status { font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: #ecfdf5; color: #057a55; border: 1px solid #a7f3d0; }
+    .record-status.win { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+    .record-status.loss { background: #f1f5f9; color: #475569; border-color: #cbd5e1; }
+    .record-meta-line { font-size: 12px; color: #334155; line-height: 1.45; }
+    .record-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-top: 6px; border-top: 1px dashed #cbd5e1; }
+    .mini-action-btn { display: inline-flex; padding: 6px 11px; border-radius: 9px; border: 1px solid #cbd5e1; background: #fff; font-size: 11.5px; font-weight: 800; cursor: pointer; text-decoration: none; color: #0f172a; }
+    .mini-action-btn.wa { background: #ecfdf5; border-color: #86efac; color: #057a55; }
+    .mini-action-btn.copied { background: #dbeafe; border-color: #93c5fd; color: #1d4ed8; }
+    .record-time { margin-left: auto; font-size: 10.5px; color: var(--muted); text-align: right; }
 
-    .participant-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 12px 14px;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      margin-bottom: 8px;
-      background: #f8fafc;
-      cursor: pointer;
-      transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .participant-item:hover { border-color: #93c5fd; box-shadow: var(--shadow-sm); }
-    .participant-item:active { transform: scale(0.99); }
-    .participant-item.winner-row { background: #fef3c7; border-color: #f59e0b; }
-
-    .user-archive-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 12px 14px;
-      border: 1px solid #cbd5e1;
-      border-radius: 14px;
-      margin-bottom: 8px;
-      background: #ffffff;
-    }
-
-    .archive-badge {
-      display: inline-block;
-      background: #eff6ff;
-      color: #1d4ed8;
-      border: 1px solid #bfdbfe;
-      font-size: 10px;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: 999px;
-      margin-top: 4px;
-    }
-
-    .user-modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.58);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 150;
-      padding: 16px;
-    }
-
-    .user-modal-backdrop.open { display: flex; animation: fadeDown 0.18s ease-out; }
-
-    .user-modal-card {
-      width: 100%;
-      max-width: 390px;
-      background: #ffffff;
-      border-radius: 22px;
-      padding: 20px 18px;
-      box-shadow: 0 22px 48px rgba(15, 23, 42, 0.28);
-      border: 1px solid #e2e8f0;
-    }
-
-    .user-modal-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 12px;
-      margin-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .user-modal-title { font-size: 16.5px; font-weight: 900; color: var(--text); }
-
-    .user-modal-info {
-      background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
-      border: 1px solid #dbeafe;
-      border-radius: 16px;
-      padding: 14px;
-      margin-bottom: 16px;
-    }
-
-    .user-info-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      padding: 6px 0;
-      font-size: 13px;
-    }
-
+    .user-modal-backdrop, .alert-modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.58); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; z-index: 150; padding: 16px; }
+    .alert-modal-backdrop { z-index: 250; }
+    .user-modal-backdrop.open, .alert-modal-backdrop.open { display: flex; }
+    .user-modal-card, .alert-modal-card { width: 100%; max-width: 390px; background: #fff; border-radius: 22px; padding: 20px 18px; box-shadow: 0 22px 48px rgba(15, 23, 42, 0.28); }
+    .alert-modal-card { max-width: 356px; text-align: center; display: flex; flex-direction: column; align-items: center; border: 1px solid #fecaca; padding: 24px 20px; }
+    .user-modal-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--border); }
+    .user-modal-title { font-size: 16.5px; font-weight: 900; }
+    .user-modal-info { background: #f8fafc; border: 1px solid #dbeafe; border-radius: 16px; padding: 14px; margin-bottom: 16px; }
+    .user-info-row { display: flex; justify-content: space-between; padding: 6px 0; font-size: 13px; }
     .user-info-row + .user-info-row { border-top: 1px dashed #cbd5e1; }
     .user-info-label { color: var(--muted); font-weight: 700; }
-    .user-info-val { color: var(--text); font-weight: 800; text-align: right; word-break: break-all; }
-
+    .user-info-val { font-weight: 800; }
     .user-modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-
-    .modal-win-btn {
-      padding: 12px 14px;
-      border: none;
-      border-radius: 12px;
-      background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
-      color: #0f172a;
-      font-size: 14px;
-      font-weight: 900;
-      cursor: pointer;
-    }
-
-    .modal-win-btn.active-winner { background: #057a55; color: #ffffff; }
-
-    .modal-pay-btn {
-      padding: 12px 14px;
-      border: none;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #1a56db 0%, #1e429f 100%);
-      color: #ffffff;
-      font-size: 14px;
-      font-weight: 900;
-      cursor: pointer;
-      text-align: center;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    /* Professional Modern Alert Modal */
-    .alert-modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.62);
-      backdrop-filter: blur(5px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 250;
-      padding: 18px;
-    }
-
-    .alert-modal-backdrop.open { display: flex; animation: fadeDown 0.18s ease-out; }
-
-    .alert-modal-card {
-      width: 100%;
-      max-width: 360px;
-      background: #ffffff;
-      border-radius: 22px;
-      padding: 22px 20px;
-      text-align: center;
-      border: 1px solid #fecaca;
-      box-shadow: 0 24px 52px rgba(15, 23, 42, 0.32);
-    }
-
-    .alert-icon-badge {
-      width: 52px;
-      height: 52px;
-      margin: 0 auto 12px;
-      border-radius: 50%;
-      background: #fde8e8;
-      color: #e02424;
-      font-size: 24px;
-      font-weight: 900;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .alert-modal-title {
-      font-size: 17.5px;
-      font-weight: 900;
-      color: #0f172a;
-      margin-bottom: 6px;
-    }
-
-    .alert-modal-msg {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.45;
-      margin-bottom: 16px;
-      font-weight: 600;
-    }
-
-    .alert-modal-actions {
-      display: flex;
-      gap: 8px;
-    }
-
-    .site-footer {
-      border-top: 1px solid var(--border);
-      background: #ffffff;
-      padding: 12px 16px;
-      text-align: center;
-      font-size: 12px;
-      color: var(--muted);
-    }
+    .modal-win-btn { padding: 12px 14px; border: none; border-radius: 12px; background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%); color: #0f172a; font-size: 14px; font-weight: 900; cursor: pointer; }
+    .modal-pay-btn { padding: 12px 14px; border: none; border-radius: 12px; background: linear-gradient(135deg, #1a56db 0%, #1e429f 100%); color: #fff; font-size: 14px; font-weight: 900; text-decoration: none; display: flex; align-items: center; justify-content: center; }
+    .alert-icon-badge { width: 50px; height: 50px; margin: 0 auto 12px; border-radius: 50%; background: #fde8e8; color: #e02424; font-size: 22px; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+    .alert-modal-title { font-size: 17px; font-weight: 900; color: #0f172a; margin-bottom: 6px; text-align: center; width: 100%; }
+    .alert-modal-msg { font-size: 13px; color: #475569; line-height: 1.55; margin-bottom: 18px; font-weight: 600; text-align: center; width: 100%; }
+    .alert-modal-actions { display: flex; gap: 10px; width: 100%; justify-content: center; }
+    .site-footer { border-top: 1px solid var(--border); background: #fff; padding: 12px 16px; text-align: center; font-size: 12px; color: var(--muted); }
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <div class="brand-icon">🎁</div>
+        <button type="button" class="brand-trigger" id="headerMenuTrigger" aria-label="Open Menu">
+          <div class="brand-icon">🎁</div>
+          <span class="hamburger-bars">☰</span>
+        </button>
         <span id="headerTitle">Lucky Rewards</span>
       </div>
-      <div class="topbar-meta">
-        <div class="live-pill">
-          <span class="live-dot"></span>
-          <span>Live Draw</span>
-        </div>
-        <button class="back-home-btn" id="headerBackBtn" style="display:none;">Home</button>
-      </div>
+      <div class="topbar-meta"><div class="live-pill"><span class="live-dot"></span><span>Live Draw</span></div><button class="back-home-btn" id="headerBackBtn" style="display:none;">Home</button></div>
     </div>
   </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer-panel" id="drawerPanel" aria-label="Navigation Menu">
+    <div class="drawer-head"><div class="drawer-title"><span>🎁</span><span>Lucky Rewards</span></div><button type="button" class="close-btn" id="closeDrawerBtn">&times;</button></div>
+    <nav class="drawer-nav">
+      <button type="button" class="drawer-nav-btn" id="drawerHomeBtn">🏠 Home</button>
+      <button type="button" class="drawer-nav-btn" id="drawerResultBtn">🏆 Check Result</button>
+      <button type="button" class="drawer-nav-btn primary-item" id="drawerAdminBtn">🛡️ Admin Panel</button>
+    </nav>
+  </aside>
 
   <div class="site-wrap">
     <div class="page-view active" id="homePage">
@@ -1493,91 +294,36 @@
 
           <section class="inline-section" id="joinCardWrap">
             <div class="join-color-card">
-              <div class="join-color-head">
-                <div class="join-color-title">
-                  <span>Join Lucky Draw</span>
-                  <span class="join-head-badge">Instant</span>
-                </div>
-                <button type="button" class="close-btn" id="closeJoinCardBtn">&times;</button>
-              </div>
+              <div class="join-color-head"><div class="join-color-title"><span>Join Lucky Draw</span><span class="join-head-badge">Instant</span></div><button type="button" class="close-btn" id="closeJoinCardBtn">&times;</button></div>
               <form id="joinForm">
-                <div class="field-box">
-                  <label class="field-label" for="joinPhone">Mobile</label>
-                  <div class="icon-input-wrap">
-                    <span class="input-badge-icon icon-badge-phone">📱</span>
-                    <input type="tel" class="color-input" id="joinPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required />
-                  </div>
-                </div>
-                <div class="field-box">
-                  <label class="field-label" for="joinName">Name <span class="opt-tag">(Optional)</span></label>
-                  <div class="icon-input-wrap">
-                    <span class="input-badge-icon icon-badge-name">👤</span>
-                    <input type="text" class="color-input" id="joinName" placeholder="Enter your name" />
-                  </div>
-                </div>
-                <div class="field-box">
-                  <label class="field-label" for="joinUpi">UPI ID <span class="opt-tag">(Optional)</span></label>
-                  <div class="icon-input-wrap">
-                    <span class="input-badge-icon icon-badge-upi">💳</span>
-                    <input type="text" class="color-input" id="joinUpi" placeholder="example@upi" pattern="^[a-zA-Z0-9._-]{2,}@[a-zA-Z]{2,}$" title="Enter valid UPI ID (e.g. name@upi)" />
-                  </div>
-                </div>
-                <div class="btn-row">
-                  <button type="button" class="btn btn-light" id="cancelJoinCardBtn">Cancel</button>
-                  <button type="submit" class="join-color-submit" id="confirmJoinBtn">Join Now</button>
-                </div>
+                <div class="field-box"><label class="field-label" for="joinPhone">Mobile <span class="autofill-tag" id="autofillStatus"></span></label><div class="icon-input-wrap"><span class="input-badge-icon icon-badge-phone">📱</span><input type="tel" class="color-input" id="joinPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required /></div></div>
+                <div class="field-box"><label class="field-label" for="joinName">Name <span class="opt-tag">(Optional)</span></label><div class="icon-input-wrap"><span class="input-badge-icon icon-badge-name">👤</span><input type="text" class="color-input" id="joinName" placeholder="Enter your name" /></div></div>
+                <div class="field-box"><label class="field-label" for="joinUpi">UPI ID <span class="opt-tag">(Optional)</span></label><div class="icon-input-wrap"><span class="input-badge-icon icon-badge-upi">💳</span><input type="text" class="color-input" id="joinUpi" placeholder="example@upi" pattern="^[a-zA-Z0-9._-]{2,}@[a-zA-Z]{2,}$" title="Enter valid UPI ID (e.g. name@upi)" /></div></div>
+                <div class="btn-row"><button type="button" class="btn btn-light" id="cancelJoinCardBtn">Cancel</button><button type="submit" class="join-color-submit" id="confirmJoinBtn">Join Now</button></div>
               </form>
             </div>
           </section>
 
-          <section class="inline-section" id="loadingCardWrap">
-            <div class="card">
-              <div class="loading-box">
-                <div class="modern-loader"></div>
-                <div class="loading-title">Verifying your details...</div>
-                <div class="loading-sub">Please wait a moment</div>
-              </div>
-            </div>
-          </section>
+          <section class="inline-section" id="loadingCardWrap"><div class="card"><div class="loading-box"><div class="modern-loader"></div><div class="loading-title">Verifying your details...</div><div class="loading-sub">Please wait a moment</div></div></div></section>
 
           <section class="inline-section" id="shareCardWrap">
             <div class="unlock-card">
-              <div class="unlock-top">
-                <span class="unlock-tag">Reward Locked</span>
-                <span class="unlock-counter" id="shareBadgeCount">0 / 10</span>
-              </div>
+              <div class="unlock-top"><span class="unlock-tag">Reward Locked</span><span class="unlock-counter" id="shareBadgeCount">0 / 10</span></div>
               <div class="unlock-heading">Share to Unlock Reward</div>
               <p class="unlock-desc">Send to <strong id="shareTargetDesc">10 friends</strong> on WhatsApp to confirm your entry &amp; payout.</p>
-              <div class="unlock-progress-panel">
-                <div class="unlock-progress-meta">
-                  <span class="unlock-progress-text" id="shareProgressText">0 of 10 Shared</span>
-                  <span class="unlock-progress-pct" id="shareProgressPct">0%</span>
-                </div>
-                <div class="progress-track">
-                  <div class="progress-fill" id="shareProgressFill"></div>
-                </div>
-              </div>
-              <button type="button" class="btn-whatsapp" id="whatsappShareBtn">
-                Share on WhatsApp
-              </button>
+              <div class="unlock-progress-panel"><div class="unlock-progress-meta"><span class="unlock-progress-text" id="shareProgressText">0 of 10 Shared</span><span class="unlock-progress-pct" id="shareProgressPct">0%</span></div><div class="progress-track"><div class="progress-fill" id="shareProgressFill"></div></div></div>
+              <button type="button" class="btn-whatsapp" id="whatsappShareBtn">Share on WhatsApp</button>
             </div>
           </section>
 
           <section class="inline-section" id="successCardWrap">
             <div class="success-pro-card" id="successProCard">
               <div class="success-pro-inner">
-                <div class="success-ring">
-                  <div class="success-check" id="successCheckIcon">✓</div>
+                <div class="success-ring"><div class="success-check" id="successCheckIcon">✓</div></div>
+                <div class="success-title" id="successTitleText">Join Successful</div>
+                <div class="success-note-hindi">
+                  अपना परिणाम देखने के लिए नीचे दिए गए <strong>Check Result</strong> बटन पर क्लिक करें। विजेता 🏆 बनने पर आपके UPI ID पर Reward Amount भेज दी जाएगी।
                 </div>
-                <div class="success-title" id="successTitleText">You Are Joined Successful</div>
-                <div class="win-amount-badge" id="winAmountBadge" style="display:none;">₹0</div>
-                <div class="status-chip" id="successStatusChip">Status: Joined &amp; Verified</div>
-                <div class="winner-announce-box" id="winnerAnnounceBox" style="display:none;"></div>
-                <div class="success-sub" id="successSubText">Winning Amount Send your UPI ID</div>
-                <div class="upi-pill" id="successUpiText">UPI: -</div>
-                <button type="button" class="rejoin-btn" id="rejoinBtn" style="display:none;">
-                  Rejoin Draw
-                </button>
               </div>
             </div>
           </section>
@@ -1586,34 +332,31 @@
         <div class="right-col is-loading-hidden" id="commentColWrap">
           <section class="card">
             <div class="social-bar">
-              <button type="button" class="social-pill" id="likeBtn">
-                <span class="icon" id="likeIcon">🤍</span>
-                <span id="totalLikesText">0</span>
-              </button>
-              <button type="button" class="social-pill" id="focusCommentBtn">
-                <span class="icon">💬</span>
-                <span id="totalCommentsText">0</span>
-              </button>
-              <button type="button" class="social-pill" id="socialShareBtn">
-                <span class="icon">🔁</span>
-                <span id="totalSharesText">0</span>
-              </button>
+              <button type="button" class="social-pill" id="likeBtn"><span class="icon" id="likeIcon">🤍</span><span id="totalLikesText">0</span></button>
+              <button type="button" class="social-pill" id="focusCommentBtn"><span class="icon">💬</span><span id="totalCommentsText">0</span></button>
+              <button type="button" class="social-pill" id="socialShareBtn"><span class="icon">🔁</span><span id="totalSharesText">0</span></button>
             </div>
-
             <form class="comment-form" id="commentForm">
               <div class="comment-avatar user-dp" id="commentInputDp">G</div>
               <input type="text" class="comment-input" id="commentInput" placeholder="Write a comment..." required />
               <button type="submit" class="comment-send-btn hidden-btn" id="commentPostBtn">Post</button>
             </form>
-
             <div class="comment-list" id="commentList"></div>
           </section>
         </div>
       </div>
+    </div>
 
-      <div class="bottom-admin-wrap">
-        <button type="button" class="bottom-admin-btn" id="openAdminBtn">Admin</button>
+    <div class="page-view" id="resultPage">
+      <div class="result-hero-card">
+        <div class="result-hero-title">Check Result Status</div>
+        <p class="result-hero-sub">अपना 10-अंकों का मोबाइल नंबर डालें और हिस्ट्री से अपना लेटेस्ट रिज़ल्ट देखें।</p>
+        <form class="result-search-form" id="resultSearchForm">
+          <input type="tel" class="result-search-input" id="resultPhoneInput" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required />
+          <button type="submit" class="result-check-btn" id="checkResultBtn">Check</button>
+        </form>
       </div>
+      <div class="result-status-wrap" id="resultStatusWrap"></div>
     </div>
 
     <div class="page-view" id="adminPage">
@@ -1622,1193 +365,568 @@
         <div class="auth-title">Admin Panel Login</div>
         <p class="auth-sub">Enter Admin Username and Password to access controls.</p>
         <form id="loginForm">
-          <div class="form-group">
-            <label>Username</label>
-            <input type="text" class="form-control" id="adminUserInput" placeholder="Enter username" autocomplete="username" required />
-          </div>
-          <div class="form-group">
-            <label>Password</label>
-            <input type="password" class="form-control" id="adminPassInput" placeholder="Enter password" autocomplete="current-password" required />
-          </div>
-          <div class="btn-row">
-            <button type="button" class="btn btn-light" id="authCancelBtn">Cancel</button>
-            <button type="submit" class="btn btn-primary" id="unlockAdminBtn">Unlock Admin</button>
-          </div>
+          <div class="form-group"><label>Username</label><input type="text" class="form-control" id="adminUserInput" placeholder="Enter username" autocomplete="username" required /></div>
+          <div class="form-group"><label>Password</label><input type="password" class="form-control" id="adminPassInput" placeholder="Enter password" autocomplete="current-password" required /></div>
+          <div class="btn-row"><button type="button" class="btn btn-light" id="authCancelBtn">Cancel</button><button type="submit" class="btn btn-primary" id="unlockAdminBtn">Unlock Admin</button></div>
         </form>
       </div>
 
       <div id="adminConsoleView" style="display:none;">
         <div class="admin-hero">
-          <div class="admin-hero-top">
-            <div class="admin-hero-title">Admin Console</div>
-            <button type="button" class="back-home-btn" id="adminLockBtn">Lock</button>
-          </div>
+          <div class="admin-hero-top"><div class="admin-hero-title">Admin Console</div><button type="button" class="back-home-btn" id="adminLockBtn">Lock</button></div>
           <div class="kpi-grid">
-            <div class="kpi-card">
-              <div class="kpi-label">Active Prize Amount</div>
-              <div class="kpi-value green" id="kpiReward">₹0</div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label">Participants</div>
-              <div class="kpi-value" id="kpiJoined">0</div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label">Saved Users</div>
-              <div class="kpi-value" id="kpiUsers">0</div>
-            </div>
+            <div class="kpi-card"><div class="kpi-label">Active Prize Amount</div><div class="kpi-value green" id="kpiReward">₹0</div></div>
+            <div class="kpi-card"><div class="kpi-label">Participants</div><div class="kpi-value" id="kpiJoined">0</div></div>
+            <div class="kpi-card"><div class="kpi-label">History</div><div class="kpi-value" id="kpiHistory">0</div></div>
           </div>
         </div>
-
         <div class="card">
           <div class="tabs">
             <button class="tab-btn active" data-tab="tabDraw">5 Prizes</button>
             <button class="tab-btn" data-tab="tabUsers">Participants</button>
-            <button class="tab-btn" data-tab="tabUserArchive">Users</button>
+            <button class="tab-btn" data-tab="tabWinners">Winners</button>
+            <button class="tab-btn" data-tab="tabHistory">History</button>
           </div>
-
           <div class="tab-panel active" id="tabDraw">
             <form id="prizesForm">
-              <div class="toggle-row" style="background:#eff6ff;border-color:#bfdbfe;color:#1e40af;margin-bottom:12px;">
-                <span>Comment Post Button</span>
-                <input type="checkbox" id="adminCommentPostEnabled" style="width:18px;height:18px;accent-color:#1a56db;" />
-              </div>
+              <div class="toggle-row" style="background:#eff6ff;border-color:#bfdbfe;color:#1e40af;margin-bottom:12px;"><span>Comment Post Button</span><input type="checkbox" id="adminCommentPostEnabled" style="width:18px;height:18px;accent-color:#1a56db;" /></div>
               <div id="adminPrizesList"></div>
-              <div class="btn-row">
-                <button type="submit" class="btn btn-success" id="savePrizesBtn">Save All 5 Prizes</button>
-              </div>
+              <div class="btn-row"><button type="submit" class="btn btn-success" id="savePrizesBtn">Save All 5 Prizes</button></div>
             </form>
           </div>
-
-          <div class="tab-panel" id="tabUsers">
-            <div id="adminParticipantsList"></div>
-            <div class="btn-row">
-              <button type="button" class="btn btn-danger" id="clearUsersBtn">Clear All Entries</button>
-            </div>
-          </div>
-
-          <div class="tab-panel" id="tabUserArchive">
-            <div id="adminUsersArchiveList"></div>
-          </div>
+          <div class="tab-panel" id="tabUsers"><div id="adminParticipantsList"></div><div class="btn-row"><button type="button" class="btn btn-danger" id="clearUsersBtn">Clear All Entries</button></div></div>
+          <div class="tab-panel" id="tabWinners"><div id="adminWinnersHistoryList"></div></div>
+          <div class="tab-panel" id="tabHistory"><div id="adminHistoryList"></div></div>
         </div>
       </div>
     </div>
   </div>
+
+  <button type="button" class="floating-result-btn" id="floatingResultBtn">🏆 Check Result</button>
 
   <div class="user-modal-backdrop" id="userActionModal">
     <div class="user-modal-card">
-      <div class="user-modal-head">
-        <div class="user-modal-title">Participant Details</div>
-        <button type="button" class="close-btn" id="closeUserModalBtn">&times;</button>
-      </div>
+      <div class="user-modal-head"><div class="user-modal-title">Participant Details</div><button type="button" class="close-btn" id="closeUserModalBtn">&times;</button></div>
       <div class="user-modal-info">
-        <div class="user-info-row">
-          <span class="user-info-label">Name</span>
-          <span class="user-info-val" id="modalUserName">-</span>
-        </div>
-        <div class="user-info-row">
-          <span class="user-info-label">Mobile</span>
-          <span class="user-info-val" id="modalUserPhone">-</span>
-        </div>
-        <div class="user-info-row">
-          <span class="user-info-label">UPI ID</span>
-          <span class="user-info-val" id="modalUserUpi">-</span>
-        </div>
+        <div class="user-info-row"><span class="user-info-label">Name</span><span class="user-info-val" id="modalUserName">-</span></div>
+        <div class="user-info-row"><span class="user-info-label">Mobile</span><span class="user-info-val" id="modalUserPhone">-</span></div>
+        <div class="user-info-row"><span class="user-info-label">UPI ID</span><span class="user-info-val" id="modalUserUpi">-</span></div>
       </div>
-      <div class="user-modal-actions">
-        <button type="button" class="modal-win-btn" id="modalWinBtn">Win</button>
-        <a class="modal-pay-btn" id="modalPayBtn" href="#">Pay</a>
-      </div>
+      <div class="user-modal-actions"><button type="button" class="modal-win-btn" id="modalWinBtn">Win</button><a class="modal-pay-btn" id="modalPayBtn" href="#">Pay</a></div>
     </div>
   </div>
 
-  <!-- Professional Modern Alert Modal -->
   <div class="alert-modal-backdrop" id="modernAlertModal">
     <div class="alert-modal-card">
       <div class="alert-icon-badge" id="alertIconBadge">!</div>
-      <div class="alert-modal-title" id="alertModalTitle">Notice</div>
-      <div class="alert-modal-msg" id="alertModalMsg">Please try again in a moment.</div>
-      <div class="alert-modal-actions">
-        <button type="button" class="btn btn-light" id="alertRetryBtn" style="display:none;">Retry</button>
-        <button type="button" class="btn btn-primary" id="alertOkBtn">OK</button>
-      </div>
+      <div class="alert-modal-title" id="alertModalTitle">सूचना</div>
+      <div class="alert-modal-msg" id="alertModalMsg">कृपया थोड़ी देर बाद पुनः प्रयास करें।</div>
+      <div class="alert-modal-actions"><button type="button" class="btn btn-light" id="alertRetryBtn" style="display:none;">पुनः प्रयास</button><button type="button" class="btn btn-primary" id="alertOkBtn">ठीक है</button></div>
     </div>
   </div>
 
-  <footer class="site-footer">
-    Lucky Rewards &copy; 2026 &bull; Instant UPI Reward Draw
-  </footer>
+  <footer class="site-footer">Lucky Rewards &copy; 2026 &bull; Instant UPI Reward Draw</footer>
 
   <script>
     (function () {
-      const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbygDD0Gbw10AvqBD1oDTHEEQW9biym3zRknYoNdOvrpkySqn_b6SwqJ8kvn9ED7vzNJ/exec";
+      const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxxW2IEohxjkn9O0F3D7W6umUKHS_gXdknsYG8bNDthb2lZmo8gaFpBUVRBMLVXeoT8/exec";
       const UPI_REGEX = /^[a-zA-Z0-9._-]{2,}@[a-zA-Z]{2,}$/;
+      const SESSION_KEY = "lr_user_state_v1";
 
-      const GIFT_ICON_SVG = "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b3b2c%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23057a55%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22220%22%20width%3D%22240%22%20height%3D%22180%22%20rx%3D%2224%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%22168%22%20width%3D%22280%22%20height%3D%2268%22%20rx%3D%2218%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22234%22%20y%3D%22168%22%20width%3D%2244%22%20height%3D%22232%22%20fill%3D%22url(%23gold)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22226%22%20width%3D%22240%22%20height%3D%2212%22%20fill%3D%22rgba(0%2C0%2C0%2C0.08)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20196%20168%20172%20132C156%20108%20172%2082%20198%2088C226%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20316%20168%20340%20132C356%20108%20340%2082%20314%2088C286%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22168%22%20r%3D%2220%22%20fill%3D%22%23f59e0b%22%2F%3E%3Ctext%20x%3D%22256%22%20y%3D%22456%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fef08a%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%3ELUCKY%20REWARDS%3C%2Ftext%3E%3C%2Fsvg%3E";
+      const GIFT_ICON_SVG = "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230b3b2c%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23057a55%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22url(%23bg)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22220%22%20width%3D%22240%22%20height%3D%22180%22%20rx%3D%2224%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22116%20y%3D%22168%22%20width%3D%22280%22%20height%3D%2268%22%20rx%3D%2218%22%20fill%3D%22%23ffffff%22%2F%3E%3Crect%20x%3D%22234%22%20y%3D%22168%22%20width%3D%2244%22%20height%3D%22232%22%20fill%3D%22url(%23gold)%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22226%22%20width%3D%22240%20height%3D%2212%22%20fill%3D%22rgba(0%2C0%2C0%2C0.08)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20196%20168%20172%20132C156%20108%20172%2082%20198%2088C226%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Cpath%20d%3D%22M256%20168C256%20168%20316%20168%20340%20132C356%20108%20340%2082%20314%2088C286%2094%20256%20168%20256%20168Z%22%20fill%3D%22url(%23gold)%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22168%22%20r%3D%2220%22%20fill%3D%22%23f59e0b%22%2F%3E%3Ctext%20x%3D%22256%22%20y%3D%22456%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fef08a%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%3ELUCKY%20REWARDS%3C%2Ftext%3E%3C%2Fsvg%3E";
+
+      function getShareUrl() {
+        const href = window.location.href || "";
+        if (/^https?:\/\//i.test(href)) { const url = new URL(href); url.hash = "dashboard"; return url.toString(); }
+        return "https://ranjanlab.github.io/LuckyRewards/#dashboard";
+      }
 
       try {
-        const manifestObj = {
-          name: "Lucky Draw & Rewards",
-          short_name: "Lucky Rewards",
-          start_url: getShareUrl(),
-          display: "standalone",
-          background_color: "#ffffff",
-          theme_color: "#057a55",
-          icons: [
-            { src: GIFT_ICON_SVG, sizes: "192x192 512x512", type: "image/svg+xml", purpose: "any maskable" }
-          ]
-        };
-        const blob = new Blob([JSON.stringify(manifestObj)], { type: "application/manifest+json" });
-        const manifestUrl = URL.createObjectURL(blob);
+        const manifestObj = { name: "Lucky Draw & Rewards", short_name: "Lucky Rewards", start_url: getShareUrl(), display: "standalone", background_color: "#ffffff", theme_color: "#057a55", icons: [{ src: GIFT_ICON_SVG, sizes: "192x192 512x512", type: "image/svg+xml", purpose: "any maskable" }] };
         const link = document.createElement("link");
-        link.rel = "manifest";
-        link.href = manifestUrl;
+        link.rel = "manifest"; link.href = URL.createObjectURL(new Blob([JSON.stringify(manifestObj)], { type: "application/manifest+json" }));
         document.head.appendChild(link);
       } catch (e) {}
 
-      let prizes = [];
-      let activePrizeIdx = 0;
-      let viewPrizeIdx = 0;
-      let hasLoadedInitialData = false;
-      let alertRetryCallback = null;
+      let prizes = [], activePrizeIdx = 0, viewPrizeIdx = 0, drawRound = 1, hasLoadedInitialData = false, alertRetryCallback = null;
+      function getActiveDraw() { return prizes[activePrizeIdx] || prizes[0] || { title: "Cash Reward", rewardAmount: 0, entryFee: 0, isFree: true, shareTarget: 10 }; }
 
-      function getActiveDraw() {
-        return prizes[activePrizeIdx] || prizes[0] || { title: "Cash Reward", rewardAmount: 0, entryFee: 0, isFree: true, shareTarget: 10 };
+      let participants = [], permanentUsers = [], winnersHistory = [], historyRecords = [];
+      let userState = loadSavedUserState();
+      let social = { likes: 0, liked: false, messages: 0, shares: 0, comments: [] };
+      let commentPostEnabled = true, isAdminUnlocked = false, pendingWhatsAppShare = false, selectedUserIdx = null, lastAutofilledPhone = "";
+
+      function loadSavedUserState() {
+        try {
+          const raw = sessionStorage.getItem(SESSION_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === "object") {
+              return { step: parsed.step || "idle", name: parsed.name || "", phone: parsed.phone || "", upi: parsed.upi || "", shareCount: Number(parsed.shareCount) || 0, isWinner: Boolean(parsed.isWinner), entryId: parsed.entryId || "", joinedRound: Number(parsed.joinedRound) || 0 };
+            }
+          }
+        } catch (e) {}
+        return { step: "idle", name: "", phone: "", upi: "", shareCount: 0, isWinner: false, entryId: "", joinedRound: 0 };
       }
 
-      let participants = [];
-      let permanentUsers = [];
-      let userState = {
-        step: "idle",
-        name: "",
-        phone: "",
-        upi: "",
-        shareCount: 0,
-        isWinner: false,
-        entryId: ""
-      };
-      let social = {
-        likes: 0,
-        liked: false,
-        messages: 0,
-        shares: 0,
-        comments: []
-      };
-      let commentPostEnabled = true;
-      let isAdminUnlocked = false;
-      let pendingWhatsAppShare = false;
-      let selectedUserIdx = null;
+      function saveUserState() { try { sessionStorage.setItem(SESSION_KEY, JSON.stringify(userState)); } catch (e) {} }
 
-      const modernAlertModal = document.getElementById("modernAlertModal");
-      const alertRetryBtn = document.getElementById("alertRetryBtn");
-      const commentColWrap = document.getElementById("commentColWrap");
+      const modernAlertModal = document.getElementById("modernAlertModal"), alertRetryBtn = document.getElementById("alertRetryBtn"), commentColWrap = document.getElementById("commentColWrap"), floatingResultBtn = document.getElementById("floatingResultBtn");
+      const drawerBackdrop = document.getElementById("drawerBackdrop"), drawerPanel = document.getElementById("drawerPanel");
+      const userActionModal = document.getElementById("userActionModal"), modalWinBtn = document.getElementById("modalWinBtn"), modalPayBtn = document.getElementById("modalPayBtn");
+
+      function openDrawer() { drawerBackdrop.classList.add("open"); drawerPanel.classList.add("open"); }
+      function closeDrawer() { drawerBackdrop.classList.remove("open"); drawerPanel.classList.remove("open"); }
+      document.getElementById("headerMenuTrigger").addEventListener("click", openDrawer);
+      document.getElementById("closeDrawerBtn").addEventListener("click", closeDrawer);
+      drawerBackdrop.addEventListener("click", closeDrawer);
 
       function showModernAlert(title, message, onRetry) {
-        document.getElementById("alertModalTitle").textContent = title || "Notice";
-        document.getElementById("alertModalMsg").textContent = message || "Please try again in a moment.";
+        document.getElementById("alertModalTitle").textContent = title || "सूचना";
+        document.getElementById("alertModalMsg").textContent = message || "कृपया थोड़ी देर बाद पुनः प्रयास करें।";
         alertRetryCallback = typeof onRetry === "function" ? onRetry : null;
         alertRetryBtn.style.display = alertRetryCallback ? "block" : "none";
         modernAlertModal.classList.add("open");
       }
 
-      document.getElementById("alertOkBtn").addEventListener("click", () => {
-        modernAlertModal.classList.remove("open");
-        alertRetryCallback = null;
-      });
-
-      alertRetryBtn.addEventListener("click", () => {
-        const fn = alertRetryCallback;
-        modernAlertModal.classList.remove("open");
-        alertRetryCallback = null;
-        if (fn) fn();
-      });
-
-      window.addEventListener("error", (ev) => {
-        ev.preventDefault();
-      });
-
-      window.addEventListener("unhandledrejection", (ev) => {
-        ev.preventDefault();
-      });
+      document.getElementById("alertOkBtn").addEventListener("click", () => { modernAlertModal.classList.remove("open"); alertRetryCallback = null; });
+      alertRetryBtn.addEventListener("click", () => { const fn = alertRetryCallback; modernAlertModal.classList.remove("open"); alertRetryCallback = null; if (fn) fn(); });
+      window.addEventListener("error", (ev) => ev.preventDefault());
+      window.addEventListener("unhandledrejection", (ev) => ev.preventDefault());
 
       function setButtonBusy(el, busy, label) {
         if (!el) return;
-        if (busy) {
-          if (!el.dataset.origHtml) el.dataset.origHtml = el.innerHTML;
-          el.classList.add("is-busy");
-          el.disabled = true;
-          el.innerHTML = `<span class="btn-spinner"></span>${label || "Please Wait..."}`;
-        } else {
-          el.classList.remove("is-busy");
-          el.disabled = false;
-          if (el.dataset.origHtml) {
-            el.innerHTML = el.dataset.origHtml;
-          }
-        }
+        if (busy) { if (!el.dataset.origHtml) el.dataset.origHtml = el.innerHTML; el.classList.add("is-busy"); el.disabled = true; el.innerHTML = `<span class="btn-spinner"></span>${label || "कृपया प्रतीक्षा करें..."}`; }
+        else { el.classList.remove("is-busy"); el.disabled = false; if (el.dataset.origHtml) el.innerHTML = el.dataset.origHtml; }
       }
 
       async function fetchWithTimeout(url, options, timeoutMs) {
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), timeoutMs || 15000);
-        try {
-          return await fetch(url, Object.assign({}, options, { signal: controller.signal }));
-        } finally {
-          clearTimeout(timer);
-        }
+        try { return await fetch(url, Object.assign({}, options, { signal: controller.signal })); } finally { clearTimeout(timer); }
       }
 
-      async function apiGetAll() {
-        const res = await fetchWithTimeout(`${SCRIPT_URL}?action=getAll`, { cache: "no-store" }, 15000);
-        if (!res.ok) throw new Error("Request failed");
-        return await res.json();
+      async function apiGetAll() { const res = await fetchWithTimeout(`${SCRIPT_URL}?action=getAll`, { cache: "no-store" }, 15000); if (!res.ok) throw new Error("Request failed"); return await res.json(); }
+      async function apiPost(payload) { const res = await fetchWithTimeout(SCRIPT_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) }, 15000); if (!res.ok) throw new Error("Request failed"); return await res.json(); }
+
+      function normalizePhone10(phone) { const d = String(phone || "").replace(/\D/g, ""); return d.length > 10 ? d.slice(-10) : d; }
+      function formatK(num) { const n = Number(num) || 0; return n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "k" : String(n); }
+      function getShareTarget() { return Math.max(1, Number(getActiveDraw().shareTarget) || 10); }
+
+      function maskMobile(phone) { const d = normalizePhone10(phone); return d.length <= 4 ? "XXXX" : "XXXX" + d.slice(4); }
+      function maskUpi(upi) { const s = String(upi || "").trim(); return !s ? "-" : (s.length <= 4 ? "XXXX" : "XXXX" + s.slice(4)); }
+      function buildDirectWhatsAppUrl(phone) { const d = normalizePhone10(phone); return `https://wa.me/${d.length === 10 ? "91" + d : d}`; }
+
+      function parseTimeMs(timeStr) {
+        const s = String(timeStr || "").trim();
+        const m = s.match(/^(\d{2})-(\d{2})-(\d{4})\s+(\d{1,2}):(\d{2}):(\d{2})\s*(AM|PM)?$/i);
+        if (!m) return 0;
+        let hrs = Number(m[4]);
+        const ampm = (m[7] || "").toUpperCase();
+        if (ampm === "PM" && hrs < 12) hrs += 12;
+        if (ampm === "AM" && hrs === 12) hrs = 0;
+        return new Date(Number(m[3]), Number(m[2]) - 1, Number(m[1]), hrs, Number(m[5]), Number(m[6])).getTime() || 0;
       }
 
-      async function apiPost(payload) {
-        const res = await fetchWithTimeout(SCRIPT_URL, {
-          method: "POST",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify(payload)
-        }, 15000);
-        if (!res.ok) throw new Error("Request failed");
-        return await res.json();
+      function parseIdNum(idStr) { const m = String(idStr || "").match(/(\d+)/); return m ? Number(m[1]) || 0 : 0; }
+      function sortLatestHistory(list) {
+        return (list || []).slice().sort((a, b) => {
+          const tDiff = parseTimeMs(b.time) - parseTimeMs(a.time);
+          if (tDiff !== 0) return tDiff;
+          return parseIdNum(b.id) - parseIdNum(a.id);
+        });
       }
 
-      function formatK(num) {
-        const n = Number(num) || 0;
-        if (n >= 1000) {
-          return (n / 1000).toFixed(1).replace(/\.0$/, "") + "k";
-        }
-        return String(n);
+      function copyMobileNumber(phone, btnEl) {
+        const digits = normalizePhone10(phone); if (!digits) return;
+        const onCopied = () => { if (!btnEl) return; const prev = btnEl.innerHTML; btnEl.classList.add("copied"); btnEl.innerHTML = "Copied ✓"; setTimeout(() => { btnEl.classList.remove("copied"); btnEl.innerHTML = prev; }, 1400); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(digits).then(onCopied).catch(() => fallbackCopy(digits, onCopied));
+        else fallbackCopy(digits, onCopied);
       }
+      function fallbackCopy(text, cb) { const ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.focus(); ta.select(); try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(ta); if (cb) cb(); }
+      function getDeclaredWinner() { return winnersHistory[0] || participants.find((p) => Boolean(p.winner)) || null; }
 
-      function getShareTarget() {
-        const d = getActiveDraw();
-        return Math.max(1, Number(d.shareTarget) || 10);
-      }
-
-      function maskMobile(phone) {
-        const digits = String(phone || "").replace(/\D/g, "");
-        if (digits.length < 4) return "XXXXXX";
-        return digits.slice(0, 2) + "XXXX" + digits.slice(-2);
-      }
-
-      function getDeclaredWinner() {
-        return participants.find((p) => Boolean(p.winner)) || null;
-      }
-
-      function getShareUrl() {
-        const href = window.location.href || "";
-        if (/^https?:\/\//i.test(href)) {
-          const url = new URL(href);
-          url.hash = "dashboard";
-          return url.toString();
-        }
-        return "https://ranjanlab.github.io/LuckyRewards/#dashboard";
+      function hasJoinedCurrentRound(phone) {
+        const digits = normalizePhone10(phone); if (!digits) return false;
+        if (userState.joinedRound === drawRound && normalizePhone10(userState.phone) === digits) return true;
+        return participants.some((p) => normalizePhone10(p.phone) === digits && (Number(p.round) || 1) === drawRound);
       }
 
       function buildHindiShareMessage() {
         const rewardFormatted = Number(getActiveDraw().rewardAmount || 0).toLocaleString("en-IN");
         const prizeTitle = getActiveDraw().title || "लकी ड्रॉ";
-        return [
-          `🎁 *धमाका ऑफर! ₹${rewardFormatted} का इनाम*`,
-          `🔥 *${prizeTitle}* में बिल्कुल फ़्री में भाग लें और सीधे अपने UPI खाते में कैश पाएँ।`,
-          `✅ आज ही कई लोगों को इनाम मिला है — कहीं आपका मौका छूट न जाए!`,
-          `👇 अभी जुड़ें और अपना लकी नंबर चेक करें:`
-        ].join("\n");
+        return [`🎁 *धमाका ऑफर! ₹${rewardFormatted} का इनाम*`, `🔥 *${prizeTitle}* में बिल्कुल फ़्री में भाग लें और सीधे अपने UPI खाते में कैश पाएँ।`, `✅ आज ही कई लोगों को इनाम मिला है — कहीं आपका मौका छूट न जाए!`, `👇 अभी जुड़ें और अपना लकी नंबर चेक करें:`].join("\n");
       }
 
       function openWhatsAppShare(shareText) {
-        const fullText = `${shareText}\n${getShareUrl()}`;
-        const waUrl = `https://wa.me/?text=${encodeURIComponent(fullText)}`;
-        pendingWhatsAppShare = true;
-        try {
-          window.history.replaceState({ page: "dashboard" }, "", getShareUrl());
-        } catch (e) {}
-        const win = window.open(waUrl, "_blank", "noopener,noreferrer");
-        if (!win) {
-          window.location.href = waUrl;
+        const encoded = encodeURIComponent(`${shareText}\n${getShareUrl()}`);
+        const appUrl = `whatsapp://send?text=${encoded}`, webUrl = `https://wa.me/?text=${encoded}`;
+        pendingWhatsAppShare = true; saveUserState();
+        if (/android/i.test(navigator.userAgent || "")) {
+          const t = setTimeout(() => { if (document.visibilityState === "visible") window.open(webUrl, "_blank", "noopener,noreferrer"); }, 900);
+          const onHide = () => { clearTimeout(t); document.removeEventListener("visibilitychange", onHide); };
+          document.addEventListener("visibilitychange", onHide);
+          window.location.href = appUrl; return;
         }
+        const win = window.open(webUrl, "_blank", "noopener,noreferrer");
+        if (!win) window.location.href = webUrl;
       }
 
-      function returnToDashboardOnReturn() {
-        if (!pendingWhatsAppShare && window.location.hash !== "#dashboard") return;
-        pendingWhatsAppShare = false;
-        showHomePage();
-        renderDraw();
-        syncFlowUI();
+      const homePage = document.getElementById("homePage"), resultPage = document.getElementById("resultPage"), adminPage = document.getElementById("adminPage");
+      const adminAuthView = document.getElementById("adminAuthView"), adminConsoleView = document.getElementById("adminConsoleView");
+      const headerTitle = document.getElementById("headerTitle"), headerBackBtn = document.getElementById("headerBackBtn");
+
+      function logoutAdminSession() {
+        isAdminUnlocked = false;
+        adminConsoleView.style.display = "none";
+        adminAuthView.style.display = "block";
+        document.getElementById("adminUserInput").value = "";
+        document.getElementById("adminPassInput").value = "";
       }
 
-      document.addEventListener("visibilitychange", () => {
-        if (document.visibilityState === "visible") {
-          returnToDashboardOnReturn();
-        }
+      function pushViewHistory(view) { try { if (window.history && window.history.pushState) window.history.pushState({ lrView: view }, "", `#${view}`); } catch (e) {} }
+      function hideAllPages() { homePage.classList.remove("active"); resultPage.classList.remove("active"); adminPage.classList.remove("active"); }
+      function showHomePage(fromPopState, skipScroll) {
+        if (adminPage.classList.contains("active")) logoutAdminSession();
+        closeDrawer(); hideAllPages(); homePage.classList.add("active"); headerTitle.textContent = "Lucky Rewards"; headerBackBtn.style.display = "none"; floatingResultBtn.classList.remove("hidden-fab");
+        if (!fromPopState) pushViewHistory("home"); if (!skipScroll) window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      function showResultPage(fromPopState) {
+        if (adminPage.classList.contains("active")) logoutAdminSession();
+        closeDrawer(); hideAllPages(); resultPage.classList.add("active"); headerTitle.textContent = "Check Result Status"; headerBackBtn.style.display = "inline-block"; floatingResultBtn.classList.add("hidden-fab");
+        if (userState.phone && !document.getElementById("resultPhoneInput").value) document.getElementById("resultPhoneInput").value = normalizePhone10(userState.phone);
+        if (!fromPopState) pushViewHistory("result"); window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      function showAdminPage(fromPopState) {
+        logoutAdminSession();
+        closeDrawer(); hideAllPages(); adminPage.classList.add("active"); headerTitle.textContent = "Admin Panel"; headerBackBtn.style.display = "inline-block"; floatingResultBtn.classList.add("hidden-fab");
+        if (!fromPopState) pushViewHistory("admin"); window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      try { if (window.history && window.history.replaceState) window.history.replaceState({ lrView: "home" }, "", "#home"); } catch (e) {}
+      window.addEventListener("popstate", (ev) => {
+        if (modernAlertModal.classList.contains("open")) { modernAlertModal.classList.remove("open"); alertRetryCallback = null; return; }
+        if (userActionModal.classList.contains("open")) { userActionModal.classList.remove("open"); return; }
+        if (drawerPanel.classList.contains("open")) { closeDrawer(); return; }
+        const st = ev.state && ev.state.lrView;
+        if (st === "admin") showAdminPage(true); else if (st === "result") showResultPage(true); else { showHomePage(true, true); renderDraw(); syncFlowUI(); }
       });
 
+      function returnToDashboardOnReturn() { if (!pendingWhatsAppShare) return; pendingWhatsAppShare = false; showHomePage(true, true); renderDraw(); syncFlowUI(); }
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") returnToDashboardOnReturn(); });
       window.addEventListener("focus", returnToDashboardOnReturn);
       window.addEventListener("pageshow", returnToDashboardOnReturn);
-      window.addEventListener("popstate", returnToDashboardOnReturn);
 
-      const homePage = document.getElementById("homePage");
-      const adminPage = document.getElementById("adminPage");
-      const adminAuthView = document.getElementById("adminAuthView");
-      const adminConsoleView = document.getElementById("adminConsoleView");
-      const headerTitle = document.getElementById("headerTitle");
-      const headerBackBtn = document.getElementById("headerBackBtn");
+      floatingResultBtn.addEventListener("click", () => showResultPage(false));
+      document.getElementById("drawerHomeBtn").addEventListener("click", () => showHomePage(false));
+      document.getElementById("drawerResultBtn").addEventListener("click", () => showResultPage(false));
+      document.getElementById("drawerAdminBtn").addEventListener("click", () => showAdminPage(false));
+      headerBackBtn.addEventListener("click", () => showHomePage(false));
+      document.getElementById("authCancelBtn").addEventListener("click", () => showHomePage(false));
+      document.getElementById("adminLockBtn").addEventListener("click", () => { logoutAdminSession(); showHomePage(false); });
 
-      function showHomePage() {
-        adminPage.classList.remove("active");
-        homePage.classList.add("active");
-        headerTitle.textContent = "Lucky Rewards";
-        headerBackBtn.style.display = "none";
-        window.scrollTo({ top: 0, behavior: "smooth" });
+      const joinPhoneInput = document.getElementById("joinPhone"), joinNameInput = document.getElementById("joinName"), joinUpiInput = document.getElementById("joinUpi"), autofillStatusEl = document.getElementById("autofillStatus");
+
+      function applyAutofillUser(u) {
+        if (!u) return;
+        if (u.name && !joinNameInput.value.trim()) joinNameInput.value = u.name;
+        if (u.upi && !joinUpiInput.value.trim()) joinUpiInput.value = u.upi;
+        if (u.name || u.upi) autofillStatusEl.textContent = "• Auto-filled";
       }
 
-      function showAdminPage() {
-        homePage.classList.remove("active");
-        adminPage.classList.add("active");
-        headerTitle.textContent = "Admin Panel";
-        headerBackBtn.style.display = "inline-block";
+      async function tryAutofillFromPhone() {
+        const phone = normalizePhone10(joinPhoneInput.value);
+        if (!/^[0-9]{10}$/.test(phone)) { autofillStatusEl.textContent = ""; return; }
+        if (phone === lastAutofilledPhone) return;
+        const localMatch = permanentUsers.find((u) => normalizePhone10(u.phone) === phone) || historyRecords.find((h) => normalizePhone10(h.phone) === phone);
+        if (localMatch) { lastAutofilledPhone = phone; applyAutofillUser(localMatch); return; }
+        try {
+          const res = await fetchWithTimeout(`${SCRIPT_URL}?action=lookupUser&phone=${encodeURIComponent(phone)}`, { cache: "no-store" }, 8000);
+          const data = await res.json();
+          if (data && data.ok && data.found && data.user) { lastAutofilledPhone = phone; applyAutofillUser(data.user); }
+        } catch (e) {}
+      }
 
-        if (isAdminUnlocked) {
-          adminAuthView.style.display = "none";
-          adminConsoleView.style.display = "block";
-          populateAdminPage();
+      joinPhoneInput.addEventListener("input", () => { const d = normalizePhone10(joinPhoneInput.value); if (d.length === 10) tryAutofillFromPhone(); else autofillStatusEl.textContent = ""; });
+      joinPhoneInput.addEventListener("blur", tryAutofillFromPhone);
+
+      function renderUserHistoryCards(phone) {
+        const rows = sortLatestHistory(historyRecords.filter((h) => normalizePhone10(h.phone) === phone))
+          .map((h) => {
+            const st = String(h.status || "PENDING").toUpperCase();
+            const cls = st === "WON" ? "win" : st === "LOST" ? "loss" : "";
+            const label = st === "WON" ? "🏆 Won" : st === "LOST" ? "❌ Lost" : "⏳ Pending";
+            const amtHtml = st === "WON" && Number(h.rewardAmount) > 0 ? ` • <strong>₹${Number(h.rewardAmount).toLocaleString("en-IN")}</strong>` : "";
+            return `<div class="history-item-card ${cls}"><div class="record-top"><strong>${escapeHTML(h.prizeTitle || "Lucky Draw")}</strong><span class="record-status ${cls}">${label}${amtHtml}</span></div><div style="margin-top:4px;color:#334155;">Mobile: ${escapeHTML(maskMobile(h.phone))} • UPI: ${escapeHTML(maskUpi(h.upi))}<br/><span style="font-size:11px;color:#64748b;">${escapeHTML(h.time || "-")}</span></div></div>`;
+          });
+        return rows.length ? rows.join("") : `<div class="history-item-card">कोई हिस्ट्री नहीं मिली।</div>`;
+      }
+
+      document.getElementById("resultSearchForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const phone = normalizePhone10(document.getElementById("resultPhoneInput").value), btn = document.getElementById("checkResultBtn"), wrap = document.getElementById("resultStatusWrap");
+        if (!/^[0-9]{10}$/.test(phone)) return showModernAlert("अमान्य मोबाइल नंबर", "कृपया 10 अंकों का सही मोबाइल नंबर दर्ज करें।");
+
+        setButtonBusy(btn, true, "जाँच जारी...");
+        wrap.innerHTML = `<div class="prize-skeleton-card"><div class="prize-skeleton-spinner"></div><div class="loading-title">Checking History...</div></div>`;
+        try { await hydrateFromSheet(false); } catch (err) {}
+
+        const rewardFormatted = Number(getActiveDraw().rewardAmount || 0).toLocaleString("en-IN");
+        const activeTitle = getActiveDraw().title || "लकी ड्रॉ";
+
+        const userHistory = sortLatestHistory(historyRecords.filter((h) => normalizePhone10(h.phone) === phone));
+        const latestHistory = userHistory[0] || null;
+
+        const historyButtonHtml = `
+          <button type="button" class="result-history-btn" id="toggleWinLossHistoryBtn">📜 Win / Loss History</button>
+          <div class="history-list-wrap" id="userHistoryListWrap" style="display:none;">${renderUserHistoryCards(phone)}</div>
+        `;
+
+        if (latestHistory) {
+          const st = String(latestHistory.status || "PENDING").toUpperCase();
+          if (st === "WON") {
+            const winAmt = Number(latestHistory.rewardAmount || getActiveDraw().rewardAmount || 0).toLocaleString("en-IN");
+            wrap.innerHTML = `<div class="result-outcome-card win"><div class="result-outcome-icon">🏆</div><div class="result-outcome-title">बधाई हो! आप जीत गए हैं</div><div class="win-amount-badge">₹${winAmt}</div><div class="result-outcome-desc"><strong>${escapeHTML(latestHistory.prizeTitle || activeTitle)}</strong></div><div class="result-entry-box"><strong>नाम:</strong> ${escapeHTML(latestHistory.name || "Winner")}<br/><strong>मोबाइल:</strong> ${escapeHTML(maskMobile(phone))}<br/><strong>UPI ID:</strong> ${escapeHTML(maskUpi(latestHistory.upi))}<br/><strong>समय:</strong> ${escapeHTML(latestHistory.time || "-")}</div><button type="button" class="result-cta-btn" id="resultGoJoinBtn">अगले ड्रॉ में भाग लें</button>${historyButtonHtml}</div>`;
+          } else if (st === "LOST") {
+            wrap.innerHTML = `<div class="result-outcome-card encourage"><div class="result-outcome-icon">✨</div><div class="result-outcome-title">इस बार थोड़ा सा चूक गए, पर आपका मौका बाकी है!</div><div class="result-outcome-desc"><strong>${escapeHTML(latestHistory.prizeTitle || activeTitle)}</strong> का रिज़ल्ट घोषित हो चुका है। निराश न हों — अगले ड्रॉ में <strong>₹${rewardFormatted}</strong> जीतने के लिए अभी दोबारा जुड़ें!</div><div class="result-entry-box"><strong>नाम:</strong> ${escapeHTML(latestHistory.name || "Member")}<br/><strong>मोबाइल:</strong> ${escapeHTML(maskMobile(phone))}<br/><strong>UPI ID:</strong> ${escapeHTML(maskUpi(latestHistory.upi))}<br/><strong>समय:</strong> ${escapeHTML(latestHistory.time || "-")}</div><button type="button" class="result-cta-btn" id="resultGoJoinBtn">अभी दोबारा भाग लें</button>${historyButtonHtml}</div>`;
+          } else {
+            wrap.innerHTML = `<div class="result-outcome-card pending"><div class="result-outcome-icon">⏳</div><div class="result-outcome-title">रिज़ल्ट पेंडिंग है</div><div class="result-outcome-desc">आपने <strong>${escapeHTML(latestHistory.prizeTitle || activeTitle)}</strong> में सफलतापूर्वक भाग लिया है। विजेता घोषित होते ही यहाँ अपडेट दिखेगा।</div><div class="result-entry-box"><strong>नाम:</strong> ${escapeHTML(latestHistory.name || "Member")}<br/><strong>मोबाइल:</strong> ${escapeHTML(maskMobile(phone))}<br/><strong>UPI ID:</strong> ${escapeHTML(maskUpi(latestHistory.upi))}<br/><strong>समय:</strong> ${escapeHTML(latestHistory.time || "-")}</div><button type="button" class="result-cta-btn" id="resultGoHomeBtn">होम पर वापस जाएं</button>${historyButtonHtml}</div>`;
+          }
         } else {
-          adminConsoleView.style.display = "none";
-          adminAuthView.style.display = "block";
-          document.getElementById("adminUserInput").value = "";
-          document.getElementById("adminPassInput").value = "";
+          wrap.innerHTML = `<div class="result-outcome-card encourage"><div class="result-outcome-icon">🎁</div><div class="result-outcome-title">इस नंबर पर कोई एंट्री नहीं मिली</div><div class="result-outcome-desc"><strong>${escapeHTML(activeTitle)}</strong> में <strong>₹${rewardFormatted}</strong> जीतने का मौका अभी खुला है। फ्री में जुड़ें और अपना नाम दर्ज करें!</div><button type="button" class="result-cta-btn" id="resultGoJoinBtn">अभी फ्री में जुड़ें</button></div>`;
         }
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      }
 
-      headerBackBtn.addEventListener("click", showHomePage);
-      document.getElementById("authCancelBtn").addEventListener("click", showHomePage);
-      document.getElementById("adminLockBtn").addEventListener("click", () => {
-        isAdminUnlocked = false;
-        showAdminPage();
+        const goJoin = document.getElementById("resultGoJoinBtn");
+        if (goJoin) goJoin.addEventListener("click", () => { showHomePage(false); joinCardWrap.classList.add("open"); joinPhoneInput.focus(); });
+        const goHome = document.getElementById("resultGoHomeBtn");
+        if (goHome) goHome.addEventListener("click", () => showHomePage(false));
+        const histBtn = document.getElementById("toggleWinLossHistoryBtn");
+        const histWrap = document.getElementById("userHistoryListWrap");
+        if (histBtn && histWrap) histBtn.addEventListener("click", () => { histWrap.style.display = histWrap.style.display === "flex" ? "none" : "flex"; });
+        setButtonBusy(btn, false);
       });
 
-      const joinCardWrap = document.getElementById("joinCardWrap");
-      const loadingCardWrap = document.getElementById("loadingCardWrap");
-      const shareCardWrap = document.getElementById("shareCardWrap");
-      const successCardWrap = document.getElementById("successCardWrap");
-
-      function hideFlowCards() {
-        joinCardWrap.classList.remove("open");
-        loadingCardWrap.classList.remove("open");
-        shareCardWrap.classList.remove("open");
-        successCardWrap.classList.remove("open");
-      }
-
-      function syncCommentPostButton() {
-        const postBtn = document.getElementById("commentPostBtn");
-        if (!postBtn) return;
-        const hasJoinedDraw = userState.step !== "idle";
-        postBtn.classList.toggle("hidden-btn", !hasJoinedDraw || !commentPostEnabled);
-      }
+      const joinCardWrap = document.getElementById("joinCardWrap"), loadingCardWrap = document.getElementById("loadingCardWrap"), shareCardWrap = document.getElementById("shareCardWrap"), successCardWrap = document.getElementById("successCardWrap");
+      function hideFlowCards() { joinCardWrap.classList.remove("open"); loadingCardWrap.classList.remove("open"); shareCardWrap.classList.remove("open"); successCardWrap.classList.remove("open"); }
+      function syncCommentPostButton() { const postBtn = document.getElementById("commentPostBtn"); if (postBtn) postBtn.classList.toggle("hidden-btn", userState.step === "idle" || !commentPostEnabled); }
 
       function syncFlowUI() {
         hideFlowCards();
-        if (userState.step === "sharing") {
-          updateShareProgressUI();
-          shareCardWrap.classList.add("open");
-        } else if (userState.step === "completed") {
-          const cardEl = document.getElementById("successProCard");
-          const iconEl = document.getElementById("successCheckIcon");
-          const titleEl = document.getElementById("successTitleText");
-          const amountBadge = document.getElementById("winAmountBadge");
-          const chipEl = document.getElementById("successStatusChip");
-          const announceEl = document.getElementById("winnerAnnounceBox");
-          const subEl = document.getElementById("successSubText");
-          const upiEl = document.getElementById("successUpiText");
-          const rejoinBtn = document.getElementById("rejoinBtn");
-
-          const declaredWinner = getDeclaredWinner();
-          const rewardFormatted = Number(getActiveDraw().rewardAmount || 0).toLocaleString("en-IN");
-          upiEl.textContent = "UPI: " + (userState.upi || "-");
-
-          if (userState.isWinner) {
-            cardEl.classList.remove("lost-mode");
-            cardEl.classList.add("winner-mode");
-            iconEl.textContent = "🏆";
-            titleEl.textContent = "Congratulations! You Won";
-            amountBadge.style.display = "inline-block";
-            amountBadge.textContent = "₹" + rewardFormatted;
-            chipEl.textContent = "Status: Winner Declared";
-            announceEl.style.display = "none";
-            subEl.textContent = "Reward payout sent to your UPI ID";
-            rejoinBtn.style.display = "block";
-          } else if (declaredWinner) {
-            cardEl.classList.remove("winner-mode");
-            cardEl.classList.add("lost-mode");
-            iconEl.textContent = "!";
-            titleEl.textContent = "Winner Declared";
-            amountBadge.style.display = "none";
-            chipEl.textContent = "Status: Better Luck Next Time";
-            announceEl.style.display = "block";
-            announceEl.innerHTML = `🏆 ${escapeHTML(declaredWinner.name)}<br/>Mobile: ${escapeHTML(maskMobile(declaredWinner.phone))}`;
-            subEl.textContent = "Rejoin to unlock next draw";
-            rejoinBtn.style.display = "block";
-          } else {
-            cardEl.classList.remove("winner-mode", "lost-mode");
-            iconEl.textContent = "✓";
-            titleEl.textContent = "You Are Joined Successful";
-            amountBadge.style.display = "none";
-            chipEl.textContent = "Status: Joined & Verified";
-            announceEl.style.display = "none";
-            subEl.textContent = "Winning Amount Send your UPI ID";
-            rejoinBtn.style.display = "none";
-          }
-
+        if (userState.step === "sharing") { updateShareProgressUI(); shareCardWrap.classList.add("open"); }
+        else if (userState.step === "completed") {
+          document.getElementById("successCheckIcon").textContent = "✓";
+          document.getElementById("successTitleText").textContent = "Join Successful";
           successCardWrap.classList.add("open");
         }
-        updateCommentInputDp();
+        document.getElementById("commentInputDp").textContent = (userState.name || "G").trim().charAt(0).toUpperCase();
         syncCommentPostButton();
       }
 
-      function updateCommentInputDp() {
-        const dpEl = document.getElementById("commentInputDp");
-        const initial = (userState.name || "G").trim().charAt(0).toUpperCase();
-        dpEl.textContent = initial;
-      }
-
       function updateShareProgressUI() {
-        const target = getShareTarget();
-        const count = Math.min(target, Number(userState.shareCount) || 0);
-        const pct = Math.round((count / target) * 100);
-        document.getElementById("shareTargetDesc").textContent = `${target} friends`;
-        document.getElementById("shareBadgeCount").textContent = `${count} / ${target}`;
-        document.getElementById("shareProgressText").textContent = `${count} of ${target} Shared`;
-        document.getElementById("shareProgressPct").textContent = `${pct}%`;
-        document.getElementById("shareProgressFill").style.width = `${pct}%`;
+        const target = getShareTarget(), count = Math.min(target, Number(userState.shareCount) || 0), pct = Math.round((count / target) * 100);
+        document.getElementById("shareTargetDesc").textContent = `${target} friends`; document.getElementById("shareBadgeCount").textContent = `${count} / ${target}`; document.getElementById("shareProgressText").textContent = `${count} of ${target} Shared`; document.getElementById("shareProgressPct").textContent = `${pct}%`; document.getElementById("shareProgressFill").style.width = `${pct}%`;
       }
 
       document.getElementById("closeJoinCardBtn").addEventListener("click", () => joinCardWrap.classList.remove("open"));
       document.getElementById("cancelJoinCardBtn").addEventListener("click", () => joinCardWrap.classList.remove("open"));
 
-      document.getElementById("rejoinBtn").addEventListener("click", () => {
-        const btn = document.getElementById("rejoinBtn");
-        setButtonBusy(btn, true, "Please Wait...");
-        setTimeout(() => {
-          userState = {
-            step: "sharing",
-            name: userState.name || "Member",
-            phone: userState.phone || "",
-            upi: userState.upi || "",
-            shareCount: 0,
-            isWinner: false,
-            entryId: ""
-          };
-          setButtonBusy(btn, false);
-          syncFlowUI();
-          renderDraw();
-          shareCardWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }, 250);
-      });
-
-      function scrollToPrize(idx) {
-        if (!prizes.length) return;
-        viewPrizeIdx = (idx + prizes.length) % prizes.length;
-        const container = document.getElementById("drawContainer");
-        const card = container.querySelector(`[data-prize-card="${viewPrizeIdx}"]`);
-        if (card) {
-          card.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-        }
-      }
-
-      const prevPrizeBtn = document.getElementById("prevPrizeBtn");
-      const nextPrizeBtn = document.getElementById("nextPrizeBtn");
+      function scrollToPrize(idx) { if (!prizes.length) return; viewPrizeIdx = (idx + prizes.length) % prizes.length; const card = document.getElementById("drawContainer").querySelector(`[data-prize-card="${viewPrizeIdx}"]`); if (card) card.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" }); }
+      const prevPrizeBtn = document.getElementById("prevPrizeBtn"), nextPrizeBtn = document.getElementById("nextPrizeBtn");
       prevPrizeBtn.addEventListener("click", () => scrollToPrize(viewPrizeIdx - 1));
       nextPrizeBtn.addEventListener("click", () => scrollToPrize(viewPrizeIdx + 1));
 
       function renderDraw() {
         const container = document.getElementById("drawContainer");
-        if (!Array.isArray(prizes) || !prizes.length) {
-          prevPrizeBtn.classList.add("hidden-arrow");
-          nextPrizeBtn.classList.add("hidden-arrow");
-          container.innerHTML = `
-            <div class="prize-skeleton-card">
-              <div class="prize-skeleton-spinner"></div>
-              <div class="loading-title">Loading Prize Please Wait...</div>
-              <div class="loading-sub">Please wait a moment...</div>
-            </div>
-          `;
-          return;
-        }
-
-        prevPrizeBtn.classList.remove("hidden-arrow");
-        nextPrizeBtn.classList.remove("hidden-arrow");
-
+        if (!Array.isArray(prizes) || !prizes.length) { prevPrizeBtn.classList.add("hidden-arrow"); nextPrizeBtn.classList.add("hidden-arrow"); container.innerHTML = `<div class="prize-skeleton-card"><div class="prize-skeleton-spinner"></div><div class="loading-title">Loading Prize Please Wait...</div><div class="loading-sub">Please wait a moment...</div></div>`; return; }
+        prevPrizeBtn.classList.remove("hidden-arrow"); nextPrizeBtn.classList.remove("hidden-arrow");
         const isCompleted = userState.step === "completed";
-
-        container.innerHTML = prizes
-          .map((p, idx) => {
-            const isActive = idx === activePrizeIdx;
-            const isFree = Boolean(p.isFree) || Number(p.entryFee) === 0;
-            const rewardFormatted = Number(p.rewardAmount || 0).toLocaleString("en-IN");
-            const btnText = !isActive
-              ? "Locked"
-              : userState.isWinner
-              ? "Winner"
-              : isCompleted
-              ? "Joined"
-              : isFree
-              ? "Join Free"
-              : "Join Now";
-
-            return `
-              <div class="reward-card ${isActive ? "" : "locked-prize"}" data-prize-card="${idx}">
-                <div class="reward-card-inner">
-                  <div class="reward-top-row">
-                    <div class="reward-badge">${escapeHTML(p.title || "Cash Reward")}</div>
-                    <div class="lock-pill">${isActive ? "ACTIVE" : "🔒 LOCKED"}</div>
-                  </div>
-                  <div class="reward-icon-ring">${isActive ? "🎁" : "🔒"}</div>
-                  <div class="reward-label">Reward Amount</div>
-                  <div class="reward-amount">₹${rewardFormatted}</div>
-                  <div class="reward-sub">${isActive ? "Direct UPI Payout to Winner" : "Currently Locked by Admin"}</div>
-                  <button class="join-btn ${isActive ? "" : "locked-btn"}" data-join-prize="${idx}" ${isActive ? "" : "disabled"}>
-                    ${btnText}
-                  </button>
-                </div>
-              </div>
-            `;
-          })
-          .join("");
-
+        container.innerHTML = prizes.map((p, idx) => {
+          const isActive = idx === activePrizeIdx, isFree = Boolean(p.isFree) || Number(p.entryFee) === 0, rewardFormatted = Number(p.rewardAmount || 0).toLocaleString("en-IN");
+          const btnText = !isActive ? "Locked" : isCompleted ? "Joined" : isFree ? "Join Free" : "Join Now";
+          return `<div class="reward-card ${isActive ? "" : "locked-prize"}" data-prize-card="${idx}"><div class="reward-card-inner"><div class="reward-top-row"><div class="reward-badge">${escapeHTML(p.title || "Cash Reward")}</div><div class="lock-pill">${isActive ? "ACTIVE" : "🔒 LOCKED"}</div></div><div class="reward-icon-ring">${isActive ? "🎁" : "🔒"}</div><div class="reward-label">Reward Amount</div><div class="reward-amount">₹${rewardFormatted}</div><div class="reward-sub">${isActive ? "Direct UPI Payout to Winner" : "Currently Locked by Admin"}</div><button class="join-btn ${isActive ? "" : "locked-btn"}" data-join-prize="${idx}" ${isActive ? "" : "disabled"}>${btnText}</button></div></div>`;
+        }).join("");
         viewPrizeIdx = activePrizeIdx;
-
         const activeCard = container.querySelector(`[data-prize-card="${activePrizeIdx}"]`);
-        if (activeCard) {
-          activeCard.scrollIntoView({ behavior: "auto", inline: "center", block: "nearest" });
-        }
-
+        if (activeCard) activeCard.scrollIntoView({ behavior: "auto", inline: "center", block: "nearest" });
         const activeBtn = container.querySelector(`[data-join-prize="${activePrizeIdx}"]`);
-        if (activeBtn) {
-          activeBtn.addEventListener("click", () => {
-            setButtonBusy(activeBtn, true, "Please Wait...");
-            setTimeout(() => {
-              setButtonBusy(activeBtn, false);
-              if (userState.step === "idle") {
-                joinCardWrap.classList.add("open");
-                joinCardWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
-              } else if (userState.step === "sharing") {
-                shareCardWrap.classList.add("open");
-                shareCardWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
-              } else {
-                successCardWrap.classList.add("open");
-                successCardWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
-              }
-            }, 220);
-          });
-        }
+        if (activeBtn) activeBtn.addEventListener("click", () => { setButtonBusy(activeBtn, true, "कृपया प्रतीक्षा करें..."); setTimeout(() => { setButtonBusy(activeBtn, false); if (userState.step === "idle") joinCardWrap.classList.add("open"); else if (userState.step === "sharing") shareCardWrap.classList.add("open"); else successCardWrap.classList.add("open"); }, 220); });
       }
 
-      document.getElementById("drawContainer").addEventListener("scroll", () => {
-        const container = document.getElementById("drawContainer");
-        const cardWidth = container.clientWidth || 1;
-        const idx = Math.round(container.scrollLeft / cardWidth);
-        if (idx >= 0 && idx < prizes.length) {
-          viewPrizeIdx = idx;
-        }
-      }, { passive: true });
-
-      const joinUpiInput = document.getElementById("joinUpi");
-      joinUpiInput.addEventListener("input", () => {
-        const val = joinUpiInput.value.trim();
-        if (!val) {
-          joinUpiInput.classList.remove("invalid-upi");
-          return;
-        }
-        joinUpiInput.classList.toggle("invalid-upi", !UPI_REGEX.test(val));
-      });
+      document.getElementById("drawContainer").addEventListener("scroll", () => { const c = document.getElementById("drawContainer"); const idx = Math.round(c.scrollLeft / (c.clientWidth || 1)); if (idx >= 0 && idx < prizes.length) viewPrizeIdx = idx; }, { passive: true });
+      joinUpiInput.addEventListener("input", () => { const val = joinUpiInput.value.trim(); if (!val) return joinUpiInput.classList.remove("invalid-upi"); joinUpiInput.classList.toggle("invalid-upi", !UPI_REGEX.test(val)); });
 
       document.getElementById("joinForm").addEventListener("submit", (e) => {
         e.preventDefault();
-        const phone = document.getElementById("joinPhone").value.trim();
-        const name = document.getElementById("joinName").value.trim() || "Member";
-        const upi = joinUpiInput.value.trim().toLowerCase();
-        const submitBtn = document.getElementById("confirmJoinBtn");
-
-        if (phone.length !== 10) {
-          showModernAlert("Invalid Mobile", "Please enter a valid 10-digit mobile number.");
-          return;
-        }
-        if (upi && !UPI_REGEX.test(upi)) {
-          joinUpiInput.classList.add("invalid-upi");
-          showModernAlert("Invalid UPI ID", "Please enter UPI ID in valid format (e.g. name@upi).");
-          return;
-        }
-
-        setButtonBusy(submitBtn, true, "Please Wait...");
-        hideFlowCards();
-        loadingCardWrap.classList.add("open");
-        loadingCardWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
-
-        setTimeout(() => {
-          userState = {
-            step: "sharing",
-            name,
-            phone,
-            upi,
-            shareCount: 0,
-            isWinner: false,
-            entryId: ""
-          };
-
-          e.target.reset();
-          joinUpiInput.classList.remove("invalid-upi");
-          setButtonBusy(submitBtn, false);
-          syncFlowUI();
-          shareCardWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }, 1400);
+        const phone = normalizePhone10(joinPhoneInput.value), name = joinNameInput.value.trim() || "Member", upi = joinUpiInput.value.trim().toLowerCase(), submitBtn = document.getElementById("confirmJoinBtn");
+        if (phone.length !== 10) return showModernAlert("अमान्य मोबाइल नंबर", "कृपया 10 अंकों का सही मोबाइल नंबर दर्ज करें।");
+        if (upi && !UPI_REGEX.test(upi)) { joinUpiInput.classList.add("invalid-upi"); return showModernAlert("अमान्य UPI ID", "कृपया सही UPI ID दर्ज करें (जैसे: name@upi)।"); }
+        if (hasJoinedCurrentRound(phone)) return showModernAlert("पहले से शामिल", "आप इस राउंड में पहले ही जुड़ चुके हैं।");
+        setButtonBusy(submitBtn, true, "कृपया प्रतीक्षा करें..."); hideFlowCards(); loadingCardWrap.classList.add("open");
+        setTimeout(() => { userState = { step: "sharing", name, phone, upi, shareCount: 0, isWinner: false, entryId: "", joinedRound: 0 }; saveUserState(); e.target.reset(); autofillStatusEl.textContent = ""; lastAutofilledPhone = ""; joinUpiInput.classList.remove("invalid-upi"); setButtonBusy(submitBtn, false); syncFlowUI(); shareCardWrap.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 1400);
       });
 
       document.getElementById("whatsappShareBtn").addEventListener("click", async () => {
-        const waBtn = document.getElementById("whatsappShareBtn");
-        setButtonBusy(waBtn, true, "Please Wait...");
-
+        const waBtn = document.getElementById("whatsappShareBtn"); setButtonBusy(waBtn, true, "कृपया प्रतीक्षा करें...");
         const target = getShareTarget();
+        userState.shareCount = Math.min(target, (Number(userState.shareCount) || 0) + 1);
+        saveUserState();
         openWhatsAppShare(buildHindiShareMessage());
 
-        userState.shareCount = Math.min(target, (Number(userState.shareCount) || 0) + 1);
-        social.shares = (Number(social.shares) || 0) + 1;
-        renderSocial();
-        apiPost({ action: "incrementStat", field: "shares", delta: 1 }).catch(() => {});
-
+        social.shares = (Number(social.shares) || 0) + 1; renderSocial(); apiPost({ action: "incrementStat", field: "shares", delta: 1 }).catch(() => {});
         if (userState.shareCount >= target) {
-          userState.step = "completed";
-          userState.isWinner = false;
-
+          userState.step = "completed"; userState.isWinner = false;
+          saveUserState(); syncFlowUI(); renderDraw();
           try {
-            const resp = await apiPost({
-              action: "joinDraw",
-              phone: userState.phone,
-              name: userState.name,
-              upi: userState.upi,
-              prizeTitle: getActiveDraw().title || ""
-            });
-            if (resp && resp.ok && resp.id) {
-              userState.entryId = resp.id;
-              await hydrateFromSheet(false);
-            } else {
-              showModernAlert("Please Try Again", "Something went wrong. Please wait a moment and try again.");
-            }
-          } catch (e) {
-            showModernAlert("Please Try Again", "Please check your internet and try again in a moment.", () => {
-              document.getElementById("whatsappShareBtn").click();
-            });
-          }
-          syncFlowUI();
-          renderDraw();
-        } else {
-          updateShareProgressUI();
-        }
+            const resp = await apiPost({ action: "joinDraw", phone: userState.phone, name: userState.name, upi: userState.upi, prizeTitle: getActiveDraw().title || "" });
+            if (resp && resp.ok && resp.id) { userState.entryId = resp.id; userState.joinedRound = resp.drawRound || drawRound; saveUserState(); await hydrateFromSheet(false); }
+            else if (resp && resp.code === "ALREADY_JOINED") showModernAlert("पहले से शामिल", "आप इस राउंड में पहले ही जुड़ चुके हैं।");
+          } catch (e) {}
+          syncFlowUI(); renderDraw();
+        } else updateShareProgressUI();
         setButtonBusy(waBtn, false);
       });
 
       function renderSocial() {
-        const likeBtn = document.getElementById("likeBtn");
-        const likeIcon = document.getElementById("likeIcon");
-        likeBtn.classList.toggle("liked", Boolean(social.liked));
-        likeIcon.textContent = social.liked ? "❤️" : "🤍";
-
-        document.getElementById("totalLikesText").textContent = formatK(social.likes);
-        document.getElementById("totalCommentsText").textContent = formatK(social.messages);
-        document.getElementById("totalSharesText").textContent = formatK(social.shares);
-
+        document.getElementById("likeBtn").classList.toggle("liked", Boolean(social.liked));
+        document.getElementById("likeIcon").textContent = social.liked ? "❤️" : "🤍";
+        document.getElementById("totalLikesText").textContent = formatK(social.likes); document.getElementById("totalCommentsText").textContent = formatK(social.messages); document.getElementById("totalSharesText").textContent = formatK(social.shares);
         syncCommentPostButton();
-
-        const list = document.getElementById("commentList");
-        list.innerHTML = (social.comments || [])
-          .map((c) => {
-            const initial = (c.name || "U").trim().charAt(0).toUpperCase();
-            return `
-              <div class="comment-item">
-                <div class="comment-avatar">${escapeHTML(initial)}</div>
-                <div class="comment-body">
-                  <div class="comment-name">
-                    <span>${escapeHTML(c.name)}</span>
-                    <span class="comment-time">${escapeHTML(c.time || "")}</span>
-                  </div>
-                  <div class="comment-text">${escapeHTML(c.text)}</div>
-                </div>
-              </div>
-            `;
-          })
-          .join("");
+        document.getElementById("commentList").innerHTML = (social.comments || []).map((c) => `<div class="comment-item"><div class="comment-avatar">${escapeHTML((c.name || "U").trim().charAt(0).toUpperCase())}</div><div class="comment-body"><div class="comment-name"><span>${escapeHTML(c.name)}</span><span class="comment-time">${escapeHTML(c.time || "")}</span></div><div class="comment-text">${escapeHTML(c.text)}</div></div></div>`).join("");
       }
 
-      setInterval(() => {
-        if (!hasLoadedInitialData) return;
-        social.likes = (Number(social.likes) || 0) + 1;
-        social.messages = (Number(social.messages) || 0) + 1;
-        social.shares = (Number(social.shares) || 0) + 1;
-        renderSocial();
-        apiPost({ action: "incrementStat", field: "likes", delta: 1 }).catch(() => {});
-        apiPost({ action: "incrementStat", field: "messages", delta: 1 }).catch(() => {});
-        apiPost({ action: "incrementStat", field: "shares", delta: 1 }).catch(() => {});
-      }, 10000);
-
-      document.getElementById("likeBtn").addEventListener("click", () => {
-        const delta = social.liked ? -1 : 1;
-        if (social.liked) {
-          social.liked = false;
-          social.likes = Math.max(0, (Number(social.likes) || 0) - 1);
-        } else {
-          social.liked = true;
-          social.likes = (Number(social.likes) || 0) + 1;
-        }
-        renderSocial();
-        apiPost({ action: "incrementStat", field: "likes", delta: delta }).catch(() => {});
-      });
-
-      document.getElementById("focusCommentBtn").addEventListener("click", () => {
-        document.getElementById("commentInput").focus();
-      });
-
-      document.getElementById("socialShareBtn").addEventListener("click", () => {
-        const shareBtn = document.getElementById("socialShareBtn");
-        setButtonBusy(shareBtn, true, "Please Wait...");
-        openWhatsAppShare(buildHindiShareMessage());
-        social.shares = (Number(social.shares) || 0) + 1;
-        renderSocial();
-        apiPost({ action: "incrementStat", field: "shares", delta: 1 }).catch(() => {});
-        setTimeout(() => setButtonBusy(shareBtn, false), 500);
-      });
+      setInterval(() => { if (!hasLoadedInitialData) return; social.likes = (Number(social.likes) || 0) + 1; social.messages = (Number(social.messages) || 0) + 1; social.shares = (Number(social.shares) || 0) + 1; renderSocial(); apiPost({ action: "incrementStat", field: "likes", delta: 1 }).catch(() => {}); apiPost({ action: "incrementStat", field: "messages", delta: 1 }).catch(() => {}); apiPost({ action: "incrementStat", field: "shares", delta: 1 }).catch(() => {}); }, 10000);
+      document.getElementById("likeBtn").addEventListener("click", () => { const d = social.liked ? -1 : 1; social.liked = !social.liked; social.likes = Math.max(0, (Number(social.likes) || 0) + d); renderSocial(); apiPost({ action: "incrementStat", field: "likes", delta: d }).catch(() => {}); });
+      document.getElementById("focusCommentBtn").addEventListener("click", () => document.getElementById("commentInput").focus());
+      document.getElementById("socialShareBtn").addEventListener("click", () => { const b = document.getElementById("socialShareBtn"); setButtonBusy(b, true, "कृपया प्रतीक्षा करें..."); openWhatsAppShare(buildHindiShareMessage()); social.shares = (Number(social.shares) || 0) + 1; renderSocial(); apiPost({ action: "incrementStat", field: "shares", delta: 1 }).catch(() => {}); setTimeout(() => setButtonBusy(b, false), 500); });
 
       document.getElementById("commentForm").addEventListener("submit", async (e) => {
-        e.preventDefault();
-        if (userState.step === "idle") {
-          showModernAlert("Join Required", "Please join the draw first to post a comment.");
-          return;
-        }
-        if (!commentPostEnabled) {
-          showModernAlert("Notice", "Comments are temporarily turned off.");
-          return;
-        }
-        const input = document.getElementById("commentInput");
-        const postBtn = document.getElementById("commentPostBtn");
-        const text = input.value.trim();
-        if (!text) return;
-
-        setButtonBusy(postBtn, true, "Please Wait...");
-        const commenterName = userState.name ? userState.name : "Guest User";
-
-        try {
-          const resp = await apiPost({ action: "addComment", name: commenterName, text: text });
-          if (resp && resp.ok) {
-            input.value = "";
-            await hydrateFromSheet(false);
-          } else {
-            showModernAlert("Please Try Again", "Could not post your comment right now. Please try again.");
-          }
-        } catch (err) {
-          showModernAlert("Please Try Again", "Please check your internet and try again in a moment.");
-        } finally {
-          setButtonBusy(postBtn, false);
-        }
-      });
-
-      document.getElementById("openAdminBtn").addEventListener("click", () => {
-        const adminBtn = document.getElementById("openAdminBtn");
-        setButtonBusy(adminBtn, true, "Please Wait...");
-        setTimeout(() => {
-          setButtonBusy(adminBtn, false);
-          showAdminPage();
-        }, 200);
+        e.preventDefault(); if (userState.step === "idle") return showModernAlert("पहले जुड़ें", "कमेंट करने के लिए पहले ड्रॉ में शामिल हों।"); if (!commentPostEnabled) return showModernAlert("सूचना", "कमेंट सुविधा अस्थायी रूप से बंद है।");
+        const input = document.getElementById("commentInput"), postBtn = document.getElementById("commentPostBtn"), text = input.value.trim(); if (!text) return;
+        setButtonBusy(postBtn, true, "कृपया प्रतीक्षा करें...");
+        try { const resp = await apiPost({ action: "addComment", name: userState.name || "Guest User", text }); if (resp && resp.ok) { input.value = ""; await hydrateFromSheet(false); } else showModernAlert("त्रुटि", "कमेंट पोस्ट नहीं हो सका। पुनः प्रयास करें।"); }
+        catch (err) { showModernAlert("कनेक्शन त्रुटि", "इंटरनेट जांचें और पुनः प्रयास करें।"); } finally { setButtonBusy(postBtn, false); }
       });
 
       document.getElementById("loginForm").addEventListener("submit", async (e) => {
-        e.preventDefault();
-        const username = document.getElementById("adminUserInput").value.trim();
-        const password = document.getElementById("adminPassInput").value.trim();
-        const unlockBtn = document.getElementById("unlockAdminBtn");
-
-        setButtonBusy(unlockBtn, true, "Please Wait...");
-        try {
-          const resp = await apiPost({ action: "adminLogin", username, password });
-          if (resp && resp.ok) {
-            isAdminUnlocked = true;
-            await hydrateFromSheet(false);
-            showAdminPage();
-            return;
-          }
-          showModernAlert("Login Failed", "Invalid Username or Password. Please try again.");
-        } catch (err) {
-          showModernAlert("Please Try Again", "Unable to sign in right now. Please try again in a moment.");
-        } finally {
-          setButtonBusy(unlockBtn, false);
-        }
+        e.preventDefault(); const u = document.getElementById("adminUserInput").value.trim(), p = document.getElementById("adminPassInput").value.trim(), b = document.getElementById("unlockAdminBtn");
+        setButtonBusy(b, true, "कृपया प्रतीक्षा करें...");
+        try { const resp = await apiPost({ action: "adminLogin", username: u, password: p }); if (resp && resp.ok) { isAdminUnlocked = true; adminAuthView.style.display = "none"; adminConsoleView.style.display = "block"; await hydrateFromSheet(false); populateAdminPage(); return; } showModernAlert("लॉगिन असफल", "यूज़रनेम या पासवर्ड गलत है।"); }
+        catch (err) { showModernAlert("कनेक्शन त्रुटि", "अभी लॉगिन नहीं हो सका। पुनः प्रयास करें।"); } finally { setButtonBusy(b, false); }
       });
 
-      document.querySelectorAll(".tab-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-          document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
-          btn.classList.add("active");
-          document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
-        });
-      });
+      document.querySelectorAll(".tab-btn").forEach((btn) => btn.addEventListener("click", () => { document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active")); document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active")); btn.classList.add("active"); document.getElementById(btn.getAttribute("data-tab")).classList.add("active"); }));
 
       function renderAdminPrizes() {
         const wrap = document.getElementById("adminPrizesList");
-        wrap.innerHTML = prizes
-          .map((p, idx) => {
-            const isActive = idx === activePrizeIdx;
-            return `
-              <div class="prize-slot-card ${isActive ? "is-active-prize" : ""}">
-                <div class="prize-slot-head">
-                  <div class="prize-slot-label">Prize #${idx + 1}</div>
-                  <button type="button" class="prize-active-btn ${isActive ? "active" : ""}" data-activate-prize="${idx}">
-                    ${isActive ? "Active ✓" : "Set Active"}
-                  </button>
-                </div>
-                <div class="form-group">
-                  <label>Prize Title</label>
-                  <input type="text" class="form-control" data-prize-field="title" data-idx="${idx}" value="${escapeHTML(p.title)}" required />
-                </div>
-                <div class="prize-mini-grid">
-                  <div class="form-group">
-                    <label>Reward (₹)</label>
-                    <input type="number" class="form-control" data-prize-field="rewardAmount" data-idx="${idx}" value="${Number(p.rewardAmount) || 0}" min="1" required />
-                  </div>
-                  <div class="form-group">
-                    <label>Shares Needed</label>
-                    <input type="number" class="form-control" data-prize-field="shareTarget" data-idx="${idx}" value="${Math.max(1, Number(p.shareTarget) || 10)}" min="1" max="100" required />
-                  </div>
-                </div>
-                <div class="toggle-row">
-                  <span>FREE Entry (₹0)</span>
-                  <input type="checkbox" data-prize-field="isFree" data-idx="${idx}" ${p.isFree ? "checked" : ""} style="width:17px;height:17px;accent-color:#057a55;" />
-                </div>
-                <div class="form-group" style="margin-bottom:0;">
-                  <label>Join Entry Amount (₹)</label>
-                  <input type="number" class="form-control" data-prize-field="entryFee" data-idx="${idx}" value="${p.isFree ? 0 : Number(p.entryFee) || 0}" min="0" ${p.isFree ? "disabled" : ""} required />
-                </div>
-              </div>
-            `;
-          })
-          .join("");
-
-        wrap.querySelectorAll("[data-activate-prize]").forEach((btn) => {
-          btn.addEventListener("click", async () => {
-            syncPrizeInputsToMemory();
-            activePrizeIdx = Number(btn.getAttribute("data-activate-prize"));
-            setButtonBusy(btn, true, "Please Wait...");
-            try {
-              const resp = await apiPost({
-                action: "saveSettings",
-                activePrizeIdx,
-                commentPostEnabled,
-                prizes
-              });
-              if (resp && resp.ok) {
-                await hydrateFromSheet(false);
-              } else {
-                showModernAlert("Please Try Again", "Unable to update right now. Please try again.");
-              }
-            } catch (err) {
-              showModernAlert("Please Try Again", "Please check your internet and try again.");
-            } finally {
-              setButtonBusy(btn, false);
-            }
-          });
-        });
-
-        wrap.querySelectorAll('[data-prize-field="isFree"]').forEach((chk) => {
-          chk.addEventListener("change", () => {
-            const i = chk.getAttribute("data-idx");
-            const feeInput = wrap.querySelector(`[data-prize-field="entryFee"][data-idx="${i}"]`);
-            if (feeInput) {
-              if (chk.checked) {
-                feeInput.value = 0;
-                feeInput.disabled = true;
-              } else {
-                feeInput.disabled = false;
-              }
-            }
-          });
-        });
+        wrap.innerHTML = prizes.map((p, idx) => `<div class="prize-slot-card ${idx === activePrizeIdx ? "is-active-prize" : ""}"><div class="prize-slot-head"><div class="prize-slot-label">Prize #${idx + 1}</div><button type="button" class="prize-active-btn ${idx === activePrizeIdx ? "active" : ""}" data-activate-prize="${idx}">${idx === activePrizeIdx ? "Active ✓" : "Set Active"}</button></div><div class="form-group"><label>Prize Title</label><input type="text" class="form-control" data-prize-field="title" data-idx="${idx}" value="${escapeHTML(p.title)}" required /></div><div class="prize-mini-grid"><div class="form-group"><label>Reward (₹)</label><input type="number" class="form-control" data-prize-field="rewardAmount" data-idx="${idx}" value="${Number(p.rewardAmount) || 0}" min="1" required /></div><div class="form-group"><label>Shares Needed</label><input type="number" class="form-control" data-prize-field="shareTarget" data-idx="${idx}" value="${Math.max(1, Number(p.shareTarget) || 10)}" min="1" max="100" required /></div></div><div class="toggle-row"><span>FREE Entry (₹0)</span><input type="checkbox" data-prize-field="isFree" data-idx="${idx}" ${p.isFree ? "checked" : ""} style="width:17px;height:17px;accent-color:#057a55;" /></div><div class="form-group" style="margin-bottom:0;"><label>Join Entry Amount (₹)</label><input type="number" class="form-control" data-prize-field="entryFee" data-idx="${idx}" value="${p.isFree ? 0 : Number(p.entryFee) || 0}" min="0" ${p.isFree ? "disabled" : ""} required /></div></div>`).join("");
+        wrap.querySelectorAll("[data-activate-prize]").forEach((btn) => btn.addEventListener("click", async () => { syncPrizeInputsToMemory(); activePrizeIdx = Number(btn.getAttribute("data-activate-prize")); setButtonBusy(btn, true, "कृपया प्रतीक्षा करें..."); try { const resp = await apiPost({ action: "saveSettings", activePrizeIdx, commentPostEnabled, prizes }); if (resp && resp.ok) await hydrateFromSheet(false); else showModernAlert("त्रुटि", "अपडेट सेव नहीं हो सका।"); } catch (err) { showModernAlert("कनेक्शन त्रुटि", "इंटरनेट जांचें और पुनः प्रयास करें।"); } finally { setButtonBusy(btn, false); } }));
+        wrap.querySelectorAll('[data-prize-field="isFree"]').forEach((chk) => chk.addEventListener("change", () => { const f = wrap.querySelector(`[data-prize-field="entryFee"][data-idx="${chk.getAttribute("data-idx")}"]`); if (f) { f.value = chk.checked ? 0 : f.value; f.disabled = chk.checked; } }));
       }
 
       function syncPrizeInputsToMemory() {
         const wrap = document.getElementById("adminPrizesList");
         for (let i = 0; i < prizes.length; i++) {
-          const titleEl = wrap.querySelector(`[data-prize-field="title"][data-idx="${i}"]`);
-          const rewardEl = wrap.querySelector(`[data-prize-field="rewardAmount"][data-idx="${i}"]`);
-          const shareEl = wrap.querySelector(`[data-prize-field="shareTarget"][data-idx="${i}"]`);
-          const freeEl = wrap.querySelector(`[data-prize-field="isFree"][data-idx="${i}"]`);
-          const feeEl = wrap.querySelector(`[data-prize-field="entryFee"][data-idx="${i}"]`);
-          if (titleEl && rewardEl && shareEl && freeEl && feeEl) {
-            const isFree = freeEl.checked;
-            prizes[i] = {
-              title: titleEl.value.trim() || `Prize #${i + 1}`,
-              rewardAmount: Math.max(1, Number(rewardEl.value) || 0),
-              shareTarget: Math.max(1, Number(shareEl.value) || 10),
-              isFree,
-              entryFee: isFree ? 0 : Math.max(0, Number(feeEl.value) || 0)
-            };
-          }
+          const t = wrap.querySelector(`[data-prize-field="title"][data-idx="${i}"]`), r = wrap.querySelector(`[data-prize-field="rewardAmount"][data-idx="${i}"]`), s = wrap.querySelector(`[data-prize-field="shareTarget"][data-idx="${i}"]`), fr = wrap.querySelector(`[data-prize-field="isFree"][data-idx="${i}"]`), fe = wrap.querySelector(`[data-prize-field="entryFee"][data-idx="${i}"]`);
+          if (t && r && s && fr && fe) prizes[i] = { title: t.value.trim() || `Prize #${i + 1}`, rewardAmount: Math.max(1, Number(r.value) || 0), shareTarget: Math.max(1, Number(s.value) || 10), isFree: fr.checked, entryFee: fr.checked ? 0 : Math.max(0, Number(fe.value) || 0) };
         }
       }
 
-      function populateAdminPage() {
-        const rewardFormatted = Number(getActiveDraw().rewardAmount || 0).toLocaleString("en-IN");
-        document.getElementById("kpiReward").textContent = "₹" + rewardFormatted;
-        document.getElementById("kpiJoined").textContent = participants.length;
-        document.getElementById("kpiUsers").textContent = permanentUsers.length;
-        document.getElementById("adminCommentPostEnabled").checked = commentPostEnabled;
-
-        renderAdminPrizes();
-        renderAdminParticipants();
-        renderAdminUsersArchive();
-      }
+      function populateAdminPage() { document.getElementById("kpiReward").textContent = "₹" + Number(getActiveDraw().rewardAmount || 0).toLocaleString("en-IN"); document.getElementById("kpiJoined").textContent = participants.length; document.getElementById("kpiHistory").textContent = historyRecords.length; document.getElementById("adminCommentPostEnabled").checked = commentPostEnabled; renderAdminPrizes(); renderAdminParticipants(); renderAdminWinnersHistory(); renderAdminHistory(); }
 
       document.getElementById("prizesForm").addEventListener("submit", async (e) => {
-        e.preventDefault();
-        syncPrizeInputsToMemory();
-        commentPostEnabled = document.getElementById("adminCommentPostEnabled").checked;
-        const saveBtn = document.getElementById("savePrizesBtn");
-        setButtonBusy(saveBtn, true, "Please Wait...");
-        try {
-          const resp = await apiPost({
-            action: "saveSettings",
-            activePrizeIdx,
-            commentPostEnabled,
-            prizes
-          });
-          if (resp && resp.ok) {
-            await hydrateFromSheet(false);
-          } else {
-            showModernAlert("Please Try Again", "Unable to save changes right now. Please try again.");
-          }
-        } catch (err) {
-          showModernAlert("Please Try Again", "Please check your internet and try again.");
-        } finally {
-          setButtonBusy(saveBtn, false);
-        }
+        e.preventDefault(); syncPrizeInputsToMemory(); commentPostEnabled = document.getElementById("adminCommentPostEnabled").checked; const b = document.getElementById("savePrizesBtn"); setButtonBusy(b, true, "कृपया प्रतीक्षा करें...");
+        try { const resp = await apiPost({ action: "saveSettings", activePrizeIdx, commentPostEnabled, prizes }); if (resp && resp.ok) await hydrateFromSheet(false); else showModernAlert("त्रुटि", "सेटिंग्स सेव नहीं हो सकीं।"); } catch (err) { showModernAlert("कनेक्शन त्रुटि", "इंटरनेट जांचें और पुनः प्रयास करें।"); } finally { setButtonBusy(b, false); }
       });
 
-      function buildUpiUrl(upiId, name, amount) {
-        const cleanUpi = encodeURIComponent(String(upiId || "").trim());
-        const cleanName = encodeURIComponent(String(name || "Winner").trim());
-        const amt = Math.max(1, Number(amount) || 0);
-        return `upi://pay?pa=${cleanUpi}&pn=${cleanName}&am=${amt}&cu=INR`;
-      }
-
-      const userActionModal = document.getElementById("userActionModal");
-      const modalWinBtn = document.getElementById("modalWinBtn");
-      const modalPayBtn = document.getElementById("modalPayBtn");
+      function buildUpiUrl(upiId, name, amount) { return `upi://pay?pa=${encodeURIComponent(String(upiId || "").trim())}&pn=${encodeURIComponent(String(name || "Winner").trim())}&am=${Math.max(1, Number(amount) || 0)}&cu=INR`; }
 
       function openUserActionModal(idx) {
-        const p = participants[idx];
-        if (!p) return;
-        selectedUserIdx = idx;
-        const rewardAmt = Number(getActiveDraw().rewardAmount) || 0;
-        const isWin = Boolean(p.winner);
-
-        document.getElementById("modalUserName").textContent = p.name || "-";
-        document.getElementById("modalUserPhone").textContent = p.phone || "-";
-        document.getElementById("modalUserUpi").textContent = p.upi || "-";
-
-        modalWinBtn.textContent = isWin ? "Winner ✓" : "Win";
-        modalWinBtn.classList.toggle("active-winner", isWin);
-
-        modalPayBtn.href = buildUpiUrl(p.upi, p.name, rewardAmt);
-        modalPayBtn.textContent = `Pay ₹${rewardAmt.toLocaleString("en-IN")}`;
-
+        const p = participants[idx]; if (!p) return; selectedUserIdx = idx; const amt = Number(getActiveDraw().rewardAmount) || 0, isWin = Boolean(p.winner);
+        document.getElementById("modalUserName").textContent = p.name || "-"; document.getElementById("modalUserPhone").textContent = p.phone || "-"; document.getElementById("modalUserUpi").textContent = p.upi || "-";
+        modalWinBtn.textContent = isWin ? "Winner ✓" : "Win"; modalWinBtn.classList.toggle("active-winner", isWin); modalPayBtn.href = buildUpiUrl(p.upi, p.name, amt); modalPayBtn.textContent = `Pay ₹${amt.toLocaleString("en-IN")}`;
         userActionModal.classList.add("open");
       }
 
-      document.getElementById("closeUserModalBtn").addEventListener("click", () => {
-        userActionModal.classList.remove("open");
-      });
-
-      userActionModal.addEventListener("click", (e) => {
-        if (e.target === userActionModal) {
-          userActionModal.classList.remove("open");
-        }
-      });
-
-      modalPayBtn.addEventListener("click", () => {
-        setButtonBusy(modalPayBtn, true, "Please Wait...");
-        setTimeout(() => setButtonBusy(modalPayBtn, false), 1200);
-      });
+      document.getElementById("closeUserModalBtn").addEventListener("click", () => userActionModal.classList.remove("open"));
+      userActionModal.addEventListener("click", (e) => { if (e.target === userActionModal) userActionModal.classList.remove("open"); });
+      modalPayBtn.addEventListener("click", () => { setButtonBusy(modalPayBtn, true, "कृपया प्रतीक्षा करें..."); setTimeout(() => setButtonBusy(modalPayBtn, false), 1200); });
 
       modalWinBtn.addEventListener("click", async () => {
         if (selectedUserIdx === null || !participants[selectedUserIdx]) return;
         const chosen = participants[selectedUserIdx];
-        setButtonBusy(modalWinBtn, true, "Please Wait...");
+        setButtonBusy(modalWinBtn, true, "कृपया प्रतीक्षा करें...");
         try {
           const resp = await apiPost({ action: "makeWinner", id: chosen.id });
           if (resp && resp.ok) {
-            await hydrateFromSheet(false);
-            openUserActionModal(selectedUserIdx);
-          } else {
-            showModernAlert("Please Try Again", "Unable to update right now. Please try again.");
-          }
-        } catch (err) {
-          showModernAlert("Please Try Again", "Please check your internet and try again.");
-        } finally {
-          setButtonBusy(modalWinBtn, false);
-        }
+            userState.step = "idle"; userState.isWinner = false; userState.entryId = ""; userState.joinedRound = 0; saveUserState();
+            userActionModal.classList.remove("open"); await hydrateFromSheet(false);
+            showModernAlert("विजेता घोषित", `${chosen.name} को विजेता घोषित कर दिया गया है।`);
+          } else showModernAlert("त्रुटि", "विजेता अपडेट नहीं हो सका।");
+        } catch (err) { showModernAlert("कनेक्शन त्रुटि", "इंटरनेट जांचें और पुनः प्रयास करें।"); }
+        finally { setButtonBusy(modalWinBtn, false); }
       });
 
       function renderAdminParticipants() {
         const list = document.getElementById("adminParticipantsList");
-        if (!participants.length) {
-          list.innerHTML = `<div class="empty-state" style="padding:18px;margin-bottom:10px;">No entries yet.</div>`;
-          return;
-        }
-        list.innerHTML = participants
-          .map((p, idx) => {
-            const isWin = Boolean(p.winner);
-            return `
-              <div class="participant-item ${isWin ? "winner-row" : ""}" data-user-card="${idx}">
-                <div style="font-size:12.5px;line-height:1.45;">
-                  <strong>${escapeHTML(p.name)}</strong> (${escapeHTML(p.phone)})<br/>
-                  <span style="color:#64748b;">UPI: ${escapeHTML(p.upi || "-")}</span><br/>
-                  <span style="font-size:10.5px;color:#057a55;font-weight:700;">${isWin ? "Winner Declared" : "Tap for Win / Pay"}</span>
-                </div>
-                <span style="font-size:10.5px;color:#64748b;text-align:right;">${escapeHTML(p.time || "")}</span>
-              </div>
-            `;
-          })
-          .join("");
-
-        list.querySelectorAll("[data-user-card]").forEach((card) => {
-          card.addEventListener("click", () => {
-            const idx = Number(card.getAttribute("data-user-card"));
-            openUserActionModal(idx);
-          });
-        });
+        if (!participants.length) { list.innerHTML = `<div class="empty-state" style="padding:18px;margin-bottom:10px;">No entries yet.</div>`; return; }
+        list.innerHTML = participants.map((p, idx) => `<div class="admin-record-card ${p.winner ? "winner-row" : ""}" data-user-card="${idx}"><div class="record-top"><div class="record-name">${escapeHTML(p.name || "Member")}</div><div class="record-status">Participant • R#${Number(p.round) || 1}</div></div><div class="record-meta-line">📱 <strong>${escapeHTML(p.phone || "-")}</strong><br/>💳 UPI: ${escapeHTML(p.upi || "-")}</div><div class="record-actions"><button type="button" class="mini-action-btn" data-copy-phone="${escapeHTML(p.phone || "")}">Copy</button><a class="mini-action-btn wa" href="${buildDirectWhatsAppUrl(p.phone)}" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><div class="record-time">${escapeHTML(p.time || "")}</div></div></div>`).join("");
+        list.querySelectorAll("[data-user-card]").forEach((card) => card.addEventListener("click", () => openUserActionModal(Number(card.getAttribute("data-user-card")))));
+        list.querySelectorAll("[data-copy-phone]").forEach((btn) => btn.addEventListener("click", (ev) => { ev.stopPropagation(); copyMobileNumber(btn.getAttribute("data-copy-phone"), btn); }));
+        list.querySelectorAll("a.mini-action-btn.wa").forEach((a) => a.addEventListener("click", (ev) => ev.stopPropagation()));
       }
 
-      function renderAdminUsersArchive() {
-        const list = document.getElementById("adminUsersArchiveList");
-        if (!permanentUsers.length) {
-          list.innerHTML = `<div class="empty-state" style="padding:18px;margin-bottom:10px;">No saved users yet.</div>`;
-          return;
-        }
-        list.innerHTML = permanentUsers
-          .map((u) => {
-            return `
-              <div class="user-archive-item">
-                <div style="font-size:12.5px;line-height:1.45;">
-                  <strong>${escapeHTML(u.name || "Member")}</strong> (${escapeHTML(u.phone || "-")})<br/>
-                  <span style="color:#64748b;">UPI: ${escapeHTML(u.upi || "-")}</span><br/>
-                  <span class="archive-badge">Permanent • Joins: ${Number(u.totalJoins) || 1}</span>
-                </div>
-                <span style="font-size:10.5px;color:#64748b;text-align:right;">
-                  First: ${escapeHTML(u.firstJoinedTime || "-")}<br/>
-                  Last: ${escapeHTML(u.lastJoinedTime || "-")}
-                </span>
-              </div>
-            `;
-          })
-          .join("");
+      function renderAdminWinnersHistory() {
+        const list = document.getElementById("adminWinnersHistoryList");
+        if (!winnersHistory.length) { list.innerHTML = `<div class="empty-state" style="padding:18px;margin-bottom:10px;">No winning history yet.</div>`; return; }
+        list.innerHTML = winnersHistory.map((w) => `<div class="admin-record-card winner-history-card"><div class="record-top"><div class="record-name">🏆 ${escapeHTML(w.name || "Winner")}</div><div class="record-status win">₹${Number(w.rewardAmount || 0).toLocaleString("en-IN")} • Round #${Number(w.round) || 1}</div></div><div class="record-meta-line">📱 <strong>${escapeHTML(w.phone || "-")}</strong><br/>💳 UPI: ${escapeHTML(w.upi || "-")} • ${escapeHTML(w.prizeTitle || "Lucky Draw")}</div><div class="record-actions"><button type="button" class="mini-action-btn" data-copy-phone="${escapeHTML(w.phone || "")}">Copy</button><a class="mini-action-btn wa" href="${buildDirectWhatsAppUrl(w.phone)}" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><div class="record-time">${escapeHTML(w.time || "")}</div></div></div>`).join("");
+        list.querySelectorAll("[data-copy-phone]").forEach((btn) => btn.addEventListener("click", () => copyMobileNumber(btn.getAttribute("data-copy-phone"), btn)));
+      }
+
+      function renderAdminHistory() {
+        const list = document.getElementById("adminHistoryList");
+        const sorted = sortLatestHistory(historyRecords);
+        if (!sorted.length) { list.innerHTML = `<div class="empty-state" style="padding:18px;margin-bottom:10px;">No history yet.</div>`; return; }
+        list.innerHTML = sorted.map((h) => {
+          const st = String(h.status || "PENDING").toUpperCase();
+          const cls = st === "WON" ? "win" : st === "LOST" ? "loss" : "";
+          const label = st === "WON" ? "Won" : st === "LOST" ? "Lost" : "Pending";
+          return `<div class="admin-record-card archive-card"><div class="record-top"><div class="record-name">${escapeHTML(h.name || "Member")}</div><div class="record-status ${cls}">${label} • R#${Number(h.round) || 1}</div></div><div class="record-meta-line">📱 <strong>${escapeHTML(h.phone || "-")}</strong><br/>💳 UPI: ${escapeHTML(h.upi || "-")} • ${escapeHTML(h.prizeTitle || "Lucky Draw")}</div><div class="record-actions"><button type="button" class="mini-action-btn" data-copy-phone="${escapeHTML(h.phone || "")}">Copy</button><a class="mini-action-btn wa" href="${buildDirectWhatsAppUrl(h.phone)}" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><div class="record-time">${escapeHTML(h.time || "")}</div></div></div>`;
+        }).join("");
+        list.querySelectorAll("[data-copy-phone]").forEach((btn) => btn.addEventListener("click", () => copyMobileNumber(btn.getAttribute("data-copy-phone"), btn)));
       }
 
       document.getElementById("clearUsersBtn").addEventListener("click", async () => {
-        const clearBtn = document.getElementById("clearUsersBtn");
-        setButtonBusy(clearBtn, true, "Please Wait...");
-        try {
-          const resp = await apiPost({ action: "clearUsers" });
-          if (resp && resp.ok) {
-            userState = {
-              step: "idle",
-              name: "",
-              phone: "",
-              upi: "",
-              shareCount: 0,
-              isWinner: false,
-              entryId: ""
-            };
-            userActionModal.classList.remove("open");
-            await hydrateFromSheet(false);
-          } else {
-            showModernAlert("Please Try Again", "Unable to clear entries right now. Please try again.");
-          }
-        } catch (err) {
-          showModernAlert("Please Try Again", "Please check your internet and try again.");
-        } finally {
-          setButtonBusy(clearBtn, false);
-        }
+        const b = document.getElementById("clearUsersBtn"); setButtonBusy(b, true, "कृपया प्रतीक्षा करें...");
+        try { const resp = await apiPost({ action: "clearUsers" }); if (resp && resp.ok) { userState = { step: "idle", name: "", phone: "", upi: "", shareCount: 0, isWinner: false, entryId: "", joinedRound: 0 }; saveUserState(); userActionModal.classList.remove("open"); await hydrateFromSheet(false); } else showModernAlert("त्रुटि", "एंट्री साफ़ नहीं हो सकीं।"); } catch (err) { showModernAlert("कनेक्शन त्रुटि", "इंटरनेट जांचें और पुनः प्रयास करें।"); } finally { setButtonBusy(b, false); }
       });
 
-      function escapeHTML(str) {
-        return String(str || "")
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;");
-      }
+      function escapeHTML(str) { return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
       async function hydrateFromSheet(showAlertOnFail) {
         try {
           const data = await apiGetAll();
-          if (!data || !data.ok) {
-            throw new Error("Load failed");
-          }
-
-          if (Array.isArray(data.prizes)) {
-            prizes = data.prizes;
-          }
-          if (typeof data.activePrizeIdx === "number") {
-            activePrizeIdx = Math.max(0, Math.min(Math.max(0, prizes.length - 1), data.activePrizeIdx));
-          }
-          if (typeof data.commentPostEnabled === "boolean") {
-            commentPostEnabled = data.commentPostEnabled;
-          }
-          if (Array.isArray(data.participants)) {
-            participants = data.participants;
-          }
-          if (Array.isArray(data.users)) {
-            permanentUsers = data.users;
-          }
-          if (data.social) {
-            social = {
-              likes: Number(data.social.likes) || 0,
-              liked: Boolean(social.liked),
-              messages: Number(data.social.messages) || 0,
-              shares: Number(data.social.shares) || 0,
-              comments: Array.isArray(data.social.comments) ? data.social.comments : []
-            };
-          }
-
+          if (!data || !data.ok) throw new Error("Load failed");
+          if (typeof data.drawRound === "number") drawRound = Math.max(1, data.drawRound);
+          if (Array.isArray(data.prizes)) prizes = data.prizes;
+          if (typeof data.activePrizeIdx === "number") activePrizeIdx = Math.max(0, Math.min(Math.max(0, prizes.length - 1), data.activePrizeIdx));
+          if (typeof data.commentPostEnabled === "boolean") commentPostEnabled = data.commentPostEnabled;
+          if (Array.isArray(data.participants)) participants = data.participants;
+          if (Array.isArray(data.users)) permanentUsers = data.users;
+          if (Array.isArray(data.winners)) winnersHistory = data.winners;
+          if (Array.isArray(data.history)) historyRecords = data.history;
+          if (data.social) social = { likes: Number(data.social.likes) || 0, liked: Boolean(social.liked), messages: Number(data.social.messages) || 0, shares: Number(data.social.shares) || 0, comments: Array.isArray(data.social.comments) ? data.social.comments : [] };
           const declaredWinner = getDeclaredWinner();
-          if (declaredWinner && userState.step === "completed") {
-            userState.isWinner = Boolean(
-              (userState.entryId && userState.entryId === declaredWinner.id) ||
-              (userState.phone && userState.phone === declaredWinner.phone)
-            );
-          }
-
-          hasLoadedInitialData = true;
-          commentColWrap.classList.remove("is-loading-hidden");
-          renderDraw();
-          syncFlowUI();
-          renderSocial();
-          if (isAdminUnlocked && adminPage.classList.contains("active")) {
-            populateAdminPage();
-          }
+          if (declaredWinner && userState.step === "completed") userState.isWinner = Boolean((userState.entryId && userState.entryId === declaredWinner.id) || (userState.phone && normalizePhone10(userState.phone) === normalizePhone10(declaredWinner.phone)));
+          saveUserState();
+          hasLoadedInitialData = true; commentColWrap.classList.remove("is-loading-hidden"); renderDraw(); syncFlowUI(); renderSocial();
+          if (isAdminUnlocked && adminPage.classList.contains("active")) populateAdminPage();
         } catch (err) {
           renderDraw();
-          if (showAlertOnFail) {
-            showModernAlert(
-              "Please Wait",
-              "Could not load details right now. Please tap Retry in a moment.",
-              () => hydrateFromSheet(true)
-            );
-          }
+          if (showAlertOnFail) showModernAlert("नेटवर्क समस्या", "डेटा लोड नहीं हो सका। पुनः प्रयास करें।", () => hydrateFromSheet(true));
         }
       }
 
-      renderDraw();
-      syncFlowUI();
-      renderSocial();
-      hydrateFromSheet(true);
+      renderDraw(); syncFlowUI(); renderSocial(); hydrateFromSheet(true);
     })();
   </script>
 </body>
